@@ -75,11 +75,28 @@ async function render(browser,m) {
     })
     if (batch && m.slug==='ab-split') {
       // Actual exports leave the chroma key intact for the user's own footage.
-      await page.addStyleTag({content: `
-        .ab-scr:empty { background: repeating-linear-gradient(0deg,#e1ddd5 0px 12px,transparent 12px 36px) 50% 72%/68% 36% no-repeat,#f7f4ec; }
-        .ab-scr:empty:after {content:'01   →   02   →   03'; font: bold 55px system-ui; position:absolute; top:25%; width:100%; text-align:center; }
-        .ab-scr:empty:nth-of-type(even):after {content:'03     01     02';transform:rotate(-8deg);}
-      `})
+      await page.evaluate(()=>{
+        for(const [index,pane] of document.querySelectorAll('.ab-scr').entries()) {
+          if (pane.children.length) continue
+          const good=index===0
+          Object.assign(pane.style,{
+            display:'grid',placeContent:'center',justifyItems:'center',
+            background:good?'#203c36':'#f1efeb',color:good?'#fffdf6':'#68635d',
+            padding:'0 70px',boxSizing:'border-box',fontSize:good?'64px':'34px',
+            fontWeight:good?'900':'500',lineHeight:'1.55'
+          })
+          if(good){
+            const kicker=document.createElement('div')
+            kicker.textContent='01   /   START SMALL'
+            Object.assign(kicker.style,{color:'#f8d468',font:'bold 25px monospace',letterSpacing:'3px'})
+            const headline=document.createElement('div')
+            headline.textContent='先做两分钟'
+            pane.append(kicker,headline)
+          }else{
+            pane.textContent='当你觉得任务太大时，可以试着把任务拆成更小的部分，先做两分钟，再决定接下来要做什么。'
+          }
+        }
+      })
     }
     const cdp=await page.context().newCDPSession(page)
     const temp=target+'.partial.mp4'
