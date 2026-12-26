@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/exploded",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "拆解图",
+    "en": "Exploded"
+  },
+  "category": "process",
+  "intents": [
+    "structure"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "把一个整体炸开成几块，标出每块名字",
+  "speech": "一个好提示词拆开是五块：角色、任务、背景、格式、例子。",
+  "examples": [
+    "examples/agent-parts.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "一个 AI Agent 由什么组成",
+      "type": "text"
+    },
+    {
+      "id": "center",
+      "label": "中心 JSON：{name, sub?}",
+      "default": "{\"name\": \"Agent\", \"sub\": \"智能体\"}",
+      "type": "object"
+    },
+    {
+      "id": "parts",
+      "label": "部件 JSON：[{name, sub?}]，3–6 个",
+      "default": "[{\"name\": \"大模型\", \"sub\": \"大脑\"}, {\"name\": \"工具\", \"sub\": \"手脚\"}, {\"name\": \"记忆\", \"sub\": \"笔记本\"}, {\"name\": \"规划\", \"sub\": \"待办清单\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.5,
+  "license": "MIT"
+}

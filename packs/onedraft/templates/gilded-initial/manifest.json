@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/gilded-initial",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "金箔首字",
+    "en": "Gilded Initial"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept",
+    "quote"
+  ],
+  "tags": [
+    "定义 / 讲一个概念",
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "很正式、有仪式感的一段话或原则",
+  "speech": "我给自己定的第一条原则：只写自己真用过的。",
+  "examples": [
+    "examples/focus.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "关于专注",
+      "type": "text"
+    },
+    {
+      "id": "letter",
+      "label": "大首字（一个字）",
+      "default": "专",
+      "type": "text"
+    },
+    {
+      "id": "text",
+      "label": "正文（会自动换行）",
+      "default": "注不是不分心，而是分心之后，还能一次次回来。工具越多，越要守住这一件事。",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.36,
+  "license": "MIT"
+}

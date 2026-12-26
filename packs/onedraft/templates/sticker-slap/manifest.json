@@ -1,0 +1,64 @@
+{
+  "id": "onedraft/sticker-slap",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "贴纸拍上来",
+    "en": "Sticker Slap"
+  },
+  "category": "compare",
+  "intents": [
+    "list",
+    "hook"
+  ],
+  "tags": [
+    "列清单 / 盘点几个",
+    "开场钩子 / 片名"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "贴纸啪啪拍上来，一个个关键词 / 标签",
+  "speech": "拖延、焦虑、完美主义，你中了几个？",
+  "examples": [
+    "examples/brush-yellow.json",
+    "examples/brush.json",
+    "examples/hook.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一个好开头的 3 个零件",
+      "type": "text"
+    },
+    {
+      "id": "stickers",
+      "label": "贴纸 JSON：[{icon, text}] 2–6 张",
+      "default": "[{\"icon\": \"❓\", \"text\": \"抛问题\"}, {\"icon\": \"🔥\", \"text\": \"给反差\"}, {\"icon\": \"🎁\", \"text\": \"许好处\"}]",
+      "type": "text"
+    },
+    {
+      "id": "center",
+      "label": "中间大字（可空）",
+      "default": "前 3 秒",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [
+    "burst",
+    "hold",
+    "mode",
+    "tone"
+  ],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 1.9,
+  "license": "MIT"
+}

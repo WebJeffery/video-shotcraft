@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/bo-timeline",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·时间线",
+    "en": "Bo Timeline"
+  },
+  "category": "data",
+  "intents": [
+    "time"
+  ],
+  "tags": [
+    "时间线 / 历程"
+  ],
+  "tone": "清爽",
+  "slot": "body",
+  "description": "一天 / 一段时间里的几个节点：时间轴画出来，卡片上下交错（3–5 个）",
+  "speech": "跟着我过一天：早上九点，大家已经坐好了。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "跟着老板过一天",
+      "type": "text"
+    },
+    {
+      "id": "events",
+      "label": "节点 JSON：[{time, text, color?}]（3–5 个）",
+      "default": "[{\"time\": \"09:00\", \"text\": \"大家坐好了\", \"color\": \"white\"}, {\"time\": \"11:00\", \"text\": \"招一位新同事\", \"color\": \"pink\"}, {\"time\": \"14:00\", \"text\": \"群里接力干活\", \"color\": \"sky\"}, {\"time\": \"17:00\", \"text\": \"看白板谁卡住\", \"color\": \"mint\"}, {\"time\": \"23:00\", \"text\": \"下班，办公室还亮\", \"color\": \"night\"}]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 3.95,
+  "license": "MIT"
+}

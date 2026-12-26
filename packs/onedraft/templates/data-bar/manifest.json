@@ -1,0 +1,80 @@
+{
+  "id": "onedraft/data-bar",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "数据",
+    "en": "Data Bar"
+  },
+  "category": "data",
+  "intents": [
+    "trend"
+  ],
+  "tags": [
+    "数据趋势 / 占比 / 排名 / 规模"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "几项数据横向比大小",
+  "speech": "三个平台的完播率：小红书 42%，抖音 31%，B 站 58%。",
+  "examples": [
+    "examples/apex-big.json",
+    "examples/apex-downloads.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "Apex Dashboard 下载量",
+      "type": "text"
+    },
+    {
+      "id": "mode",
+      "label": "bars 条形图 / big 关键数字",
+      "default": "bars",
+      "type": "text"
+    },
+    {
+      "id": "bars",
+      "label": "条形 JSON：[{label, value}]，2–6 条",
+      "default": "[{\"label\": \"3 月\", \"value\": 8}, {\"label\": \"6 月\", \"value\": 21}, {\"label\": \"9 月\", \"value\": 45}, {\"label\": \"11 月\", \"value\": 68}]",
+      "type": "text"
+    },
+    {
+      "id": "unit",
+      "label": "单位",
+      "default": "K",
+      "type": "text"
+    },
+    {
+      "id": "highlight",
+      "label": "高亮第几条（0 = 最大值）",
+      "default": "0",
+      "type": "text"
+    },
+    {
+      "id": "big",
+      "label": "关键数字（big 模式）",
+      "default": "68K+",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "数字下的说明（big 模式）",
+      "default": "累计下载，仍在增长",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.5,
+  "license": "MIT"
+}

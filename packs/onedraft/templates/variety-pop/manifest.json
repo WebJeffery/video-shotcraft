@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/variety-pop",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "综艺花字",
+    "en": "Variety Pop"
+  },
+  "category": "intro",
+  "intents": [
+    "hook",
+    "fun"
+  ],
+  "tags": [
+    "开场钩子 / 片名",
+    "节奏点 / 调侃 / 情绪起伏"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "综艺花字砸出来，情绪高点",
+  "speech": "我直接震惊！",
+  "examples": [
+    "examples/wow.json"
+  ],
+  "parameters": [
+    {
+      "id": "words",
+      "label": "花字 JSON：[\"…\"] 1–4 个，依次砸出",
+      "default": "[\"什么？！\", \"一句话\", \"剪完了\"]",
+      "type": "array"
+    },
+    {
+      "id": "sub",
+      "label": "下方小字（可空）",
+      "default": "这也太省事了吧",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.3,
+  "license": "MIT"
+}

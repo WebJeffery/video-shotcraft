@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/fishbone",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "鱼骨图",
+    "en": "Fishbone"
+  },
+  "category": "process",
+  "intents": [
+    "cause"
+  ],
+  "tags": [
+    "原因分析 / 推导 / 拆问题"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "一个问题有好几类原因",
+  "speech": "视频没流量，原因无非这四类。",
+  "examples": [
+    "examples/ai-tone.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "AI 写的稿子为什么不像人话",
+      "type": "text"
+    },
+    {
+      "id": "problem",
+      "label": "鱼头：问题",
+      "default": "不像人话",
+      "type": "text"
+    },
+    {
+      "id": "causes",
+      "label": "鱼刺 JSON：[{label, items?: [\"…\"]}]，2–6 根",
+      "default": "[{\"label\": \"提示词\", \"items\": [\"没给例子\"]}, {\"label\": \"素材\", \"items\": [\"只给了主题\"]}, {\"label\": \"语气\", \"items\": [\"没说给谁看\"]}, {\"label\": \"流程\", \"items\": [\"一次生成不改\"]}]",
+      "type": "array"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.9,
+  "license": "MIT"
+}

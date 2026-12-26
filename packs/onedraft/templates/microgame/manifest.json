@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/microgame",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "闯关快闪",
+    "en": "Microgame"
+  },
+  "category": "story",
+  "intents": [
+    "fun",
+    "list"
+  ],
+  "tags": [
+    "节奏点 / 调侃 / 情绪起伏",
+    "列清单 / 盘点几个"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "一关一个指令、越来越快，适合快节奏连续小任务",
+  "speech": "选题、写稿、录音、剪辑、发布，五关一口气通关。",
+  "examples": [
+    "examples/video.json"
+  ],
+  "parameters": [
+    {
+      "id": "levels",
+      "label": "关卡指令 JSON：[\"…\"] 3–6 关",
+      "default": "[\"找到选题！\", \"写出钩子！\", \"剪掉废话！\", \"配上字幕！\"]",
+      "type": "array"
+    },
+    {
+      "id": "boss",
+      "label": "Boss 关",
+      "default": "按时发布！",
+      "type": "text"
+    },
+    {
+      "id": "win",
+      "label": "通关字",
+      "default": "CLEAR!",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.56,
+  "license": "MIT"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/lidar-survey",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "点云扫描",
+    "en": "Lidar Survey"
+  },
+  "category": "story",
+  "intents": [
+    "evidence",
+    "structure"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘",
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "从一堆杂乱信息里扫出隐藏的结构",
+  "speech": "看似杂乱的 100 条爆款，扫一遍就看出规律了。",
+  "examples": [
+    "examples/notes.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一堆杂乱的笔记里，藏着什么",
+      "type": "text"
+    },
+    {
+      "id": "layers",
+      "label": "被扫出来的结构 JSON：[\"…\"] 2–5 层，从上到下",
+      "default": "[\"灵感\", \"选题\", \"文案\", \"视频\"]",
+      "type": "array"
+    },
+    {
+      "id": "measure",
+      "label": "最后量出来的数字（可空）",
+      "default": "4 层工作流",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.1,
+  "license": "MIT"
+}

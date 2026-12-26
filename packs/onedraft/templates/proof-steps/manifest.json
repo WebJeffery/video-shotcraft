@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/proof-steps",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "逻辑推导",
+    "en": "Proof Steps"
+  },
+  "category": "process",
+  "intents": [
+    "cause"
+  ],
+  "tags": [
+    "原因分析 / 推导 / 拆问题"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "一步步逻辑推导出结论",
+  "speech": "如果时间有限，又必须日更，那唯一的办法就是自动化。",
+  "examples": [
+    "examples/run-first.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "为什么要先跑通一次再自动化？",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "推导 JSON：[{text, why?}]，2–5 步",
+      "default": "[{\"text\": \"自动化 = 让它在你不看的时候干活\", \"why\": \"定义\"}, {\"text\": \"没跑通过，就不知道它会在哪出错\", \"why\": \"前提\"}, {\"text\": \"你不看的时候出错，就没人发现\", \"why\": \"推出\"}]",
+      "type": "array"
+    },
+    {
+      "id": "conclusion",
+      "label": "结论",
+      "default": "所以：先手动跑通，再交给定时任务",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.3,
+  "license": "MIT"
+}

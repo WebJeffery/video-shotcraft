@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/trailer",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "下期预告",
+    "en": "Trailer"
+  },
+  "category": "outro",
+  "intents": [
+    "cta",
+    "hook"
+  ],
+  "tags": [
+    "引导关注 / 导流 / 下期",
+    "开场钩子 / 片名"
+  ],
+  "tone": "高级",
+  "slot": "end",
+  "description": "下期预告 / 系列预告，电影预告片感",
+  "speech": "下期，我会把整个工作台开源。",
+  "examples": [
+    "examples/next-episode.json"
+  ],
+  "parameters": [
+    {
+      "id": "lines",
+      "label": "逐句闪现的字幕 JSON：[..]，2–5 句",
+      "default": "[\"你以为 AI 只能聊天\", \"其实它能替你上班\", \"下一期\"]",
+      "type": "array"
+    },
+    {
+      "id": "title",
+      "label": "最后的大标题",
+      "default": "让 Bot 自己跑一整天",
+      "type": "text"
+    },
+    {
+      "id": "date",
+      "label": "上线时间（可空）",
+      "default": "周五 晚 8 点",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.3,
+  "license": "MIT"
+}

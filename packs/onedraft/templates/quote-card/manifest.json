@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/quote-card",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "金句",
+    "en": "Quote Card"
+  },
+  "category": "ideas",
+  "intents": [
+    "quote"
+  ],
+  "tags": [
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "最标准的金句卡",
+  "speech": "工具会过时，但搭建系统的能力不会。",
+  "examples": [
+    "examples/system.json"
+  ],
+  "parameters": [
+    {
+      "id": "quote",
+      "label": "金句 / 观点（≤ 40 字为佳）",
+      "default": "工具会过时，但搭建系统的能力不会。",
+      "type": "text"
+    },
+    {
+      "id": "marks",
+      "label": "荧光笔重点词 JSON 数组",
+      "default": "[\"搭建系统的能力\"]",
+      "type": "array"
+    },
+    {
+      "id": "author",
+      "label": "署名 / 出处（可空）",
+      "default": "—— 作者",
+      "type": "text"
+    },
+    {
+      "id": "label",
+      "label": "左上角小标签（可空），如 观点 / 金句 / 划重点",
+      "default": "划重点",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.8,
+  "license": "MIT"
+}

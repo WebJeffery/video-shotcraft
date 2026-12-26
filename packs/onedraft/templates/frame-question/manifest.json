@@ -1,0 +1,64 @@
+{
+  "id": "onedraft/frame-question",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "取景框问题",
+    "en": "Frame Question"
+  },
+  "category": "intro",
+  "intents": [
+    "hook",
+    "pain"
+  ],
+  "tags": [
+    "开场钩子 / 片名",
+    "痛点 / 焦虑场景"
+  ],
+  "tone": "高级",
+  "slot": "open",
+  "description": "四角括号框住两行铺垫 + 一行黄色问题，抛问题式开场",
+  "speech": "你有没有想过，剪一条视频到底要多久？",
+  "examples": [
+    "examples/paper.json",
+    "examples/why-claude.json"
+  ],
+  "parameters": [
+    {
+      "id": "lines",
+      "label": "铺垫行 JSON：[\"第一行\", \"第二行\"]（可空）",
+      "default": "[\"Claude：门槛最高\", \"风险也最高\"]",
+      "type": "array"
+    },
+    {
+      "id": "question",
+      "label": "问题（强调色）",
+      "default": "为什么学长还要用它？",
+      "type": "text"
+    },
+    {
+      "id": "side",
+      "label": "位置：right / center / left",
+      "default": "right",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "全部出完后停几秒",
+      "default": "2.5",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：green（叠在口播上，默认）/ paper / white",
+      "default": "green",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.17,
+  "license": "MIT"
+}

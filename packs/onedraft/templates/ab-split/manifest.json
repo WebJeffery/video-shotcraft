@@ -1,0 +1,75 @@
+{
+  "id": "onedraft/ab-split",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "双屏对比",
+    "en": "Ab Split"
+  },
+  "category": "compare",
+  "intents": [
+    "compare",
+    "over"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化",
+    "叠在录屏 / 实拍上"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "同一件事用 / 不用两段效果并排对比，左右两段视频（或截图）同时播放",
+  "speech": "同一句话，左边是没用 Skill 写的，右边是用了的，你自己看。",
+  "examples": [
+    "examples/skill-vs.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "同一句话，用 / 不用 Skill",
+      "type": "text"
+    },
+    {
+      "id": "prompt",
+      "label": "顶部提示词条（可空）",
+      "default": "做一段 30 秒的动画：为什么我们会拖延",
+      "type": "text"
+    },
+    {
+      "id": "left",
+      "label": "左屏 JSON：{label, tone: good|bad, caption?, src?（图片绝对路径；不填=绿幕，剪映里抠绿后垫视频）}",
+      "default": "{\"label\": \"✓ 用了新 Skill\", \"tone\": \"good\", \"caption\": \"有故事、有转场、字不挤\"}",
+      "type": "object"
+    },
+    {
+      "id": "right",
+      "label": "右屏 JSON：{label, tone: good|bad, caption?, src?}",
+      "default": "{\"label\": \"✗ 没用 Skill\", \"tone\": \"bad\", \"caption\": \"字堆满屏，画面不动\"}",
+      "type": "object"
+    },
+    {
+      "id": "hold",
+      "label": "两屏同时播放几秒",
+      "default": "6",
+      "type": "text"
+    },
+    {
+      "id": "winner",
+      "label": "最后标出赢家：left / right / 空",
+      "default": "left",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.4,
+  "license": "MIT"
+}

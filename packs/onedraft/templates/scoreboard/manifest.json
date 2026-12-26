@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/scoreboard",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "比分牌",
+    "en": "Scoreboard"
+  },
+  "category": "compare",
+  "intents": [
+    "compare"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化"
+  ],
+  "tone": "新闻",
+  "slot": "body",
+  "description": "两方比分对决",
+  "speech": "Claude 对 GPT，三局两胜。",
+  "examples": [
+    "examples/writing-match.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "顶部小字（赛事名）",
+      "default": "长文写作 · 第 3 回合",
+      "type": "text"
+    },
+    {
+      "id": "left",
+      "label": "左方 JSON：{name, score}",
+      "default": "{\"name\": \"Claude\", \"score\": 3}",
+      "type": "object"
+    },
+    {
+      "id": "right",
+      "label": "右方 JSON：{name, score}",
+      "default": "{\"name\": \"ChatGPT\", \"score\": 2}",
+      "type": "object"
+    },
+    {
+      "id": "comment",
+      "label": "解说一句话",
+      "default": "Claude 在逻辑连贯上再拿一分！",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.5,
+  "license": "MIT"
+}

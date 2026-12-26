@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/terminal",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "终端打字",
+    "en": "Terminal"
+  },
+  "category": "demo",
+  "intents": [
+    "demo"
+  ],
+  "tags": [
+    "演示操作（没有录屏时）"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "命令行一行行打字运行",
+  "speech": "输入这一行命令，回车，就装好了。",
+  "examples": [
+    "examples/weekly-report.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一句话让 Claude 写好周报",
+      "type": "text"
+    },
+    {
+      "id": "window",
+      "label": "窗口标题",
+      "default": "Claude Code",
+      "type": "text"
+    },
+    {
+      "id": "lines",
+      "label": "行 JSON：[{type: in|out, text}]；in 是输入（逐字打出），out 是回复",
+      "default": "[{\"type\": \"in\", \"text\": \"帮我把这周的会议记录整理成周报，按项目分组\"}, {\"type\": \"out\", \"text\": \"好的，读取了 12 份会议记录……\"}, {\"type\": \"out\", \"text\": \"✓ 已按 3 个项目整理，保存为 周报-12月第1周.md\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.4,
+  "license": "MIT"
+}

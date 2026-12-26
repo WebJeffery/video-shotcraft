@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/data-story",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "折线趋势",
+    "en": "Data Story"
+  },
+  "category": "data",
+  "intents": [
+    "trend"
+  ],
+  "tags": [
+    "数据趋势 / 占比 / 排名 / 规模"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "一条折线讲涨跌，标出拐点",
+  "speech": "粉丝在第三个月突然涨起来，就是因为这条视频。",
+  "examples": [
+    "examples/apex-growth.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "Apex Dashboard 下载量",
+      "type": "text"
+    },
+    {
+      "id": "points",
+      "label": "数据 JSON：[{x, y}]，4–12 个",
+      "default": "[{\"x\": \"1月\", \"y\": 3}, {\"x\": \"3月\", \"y\": 8}, {\"x\": \"5月\", \"y\": 15}, {\"x\": \"7月\", \"y\": 26}, {\"x\": \"9月\", \"y\": 41}, {\"x\": \"11月\", \"y\": 68}]",
+      "type": "array"
+    },
+    {
+      "id": "unit",
+      "label": "单位（显示在最后一个点）",
+      "default": "K",
+      "type": "text"
+    },
+    {
+      "id": "notes",
+      "label": "标注 JSON：[{at: 第几个点(从1数), text}]",
+      "default": "[{\"at\": 3, \"text\": \"上了插件市场首页\"}, {\"at\": 6, \"text\": \"出了视频教程\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.85,
+  "license": "MIT"
+}

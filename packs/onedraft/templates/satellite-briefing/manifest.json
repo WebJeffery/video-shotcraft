@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/satellite-briefing",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "卫星前后对比",
+    "en": "Satellite Briefing"
+  },
+  "category": "compare",
+  "intents": [
+    "compare"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "同一个地方前后两张俯视图滑块对比",
+  "speech": "一年前和现在的工作台，你看变化有多大。",
+  "examples": [
+    "examples/todo.json"
+  ],
+  "parameters": [
+    {
+      "id": "place",
+      "label": "左上角地点 / 对象",
+      "default": "我的待办清单",
+      "type": "text"
+    },
+    {
+      "id": "before",
+      "label": "之前 JSON：{label, size: 0–1}",
+      "default": "{\"label\": \"2025 年 1 月\", \"size\": 0.85}",
+      "type": "object"
+    },
+    {
+      "id": "after",
+      "label": "之后 JSON：{label, size: 0–1}",
+      "default": "{\"label\": \"2026 年 1 月\", \"size\": 0.25}",
+      "type": "object"
+    },
+    {
+      "id": "stat",
+      "label": "结论数字（可空）",
+      "default": "-70%",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.0,
+  "license": "MIT"
+}

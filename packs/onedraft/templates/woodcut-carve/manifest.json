@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/woodcut-carve",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "木刻刻字",
+    "en": "Woodcut Carve"
+  },
+  "category": "ideas",
+  "intents": [
+    "quote"
+  ],
+  "tags": [
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "一刀刀刻出来的一句话，坚定、有分量",
+  "speech": "能坚持下来的人，最后都赢了。",
+  "examples": [
+    "examples/slow.json"
+  ],
+  "parameters": [
+    {
+      "id": "text",
+      "label": "刻出来的字（8 字以内最好）",
+      "default": "一刀一刀来",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "下方小字（可空）",
+      "default": "慢就是快",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.4,
+  "license": "MIT"
+}

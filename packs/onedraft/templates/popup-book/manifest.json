@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/popup-book",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "立体书翻开",
+    "en": "Popup Book"
+  },
+  "category": "process",
+  "intents": [
+    "structure",
+    "story"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理",
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "一层层立起来，最后一层是结论",
+  "speech": "一层是选题，一层是结构，最上面一层是你的观点。",
+  "examples": [
+    "examples/video.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "做一条视频，像搭一本立体书",
+      "type": "text"
+    },
+    {
+      "id": "layers",
+      "label": "立起来的纸片 JSON：从后往前 [\"…\"] 2–5 层",
+      "default": "[\"背景：选题\", \"中景：文案\", \"前景：画面\"]",
+      "type": "array"
+    },
+    {
+      "id": "final",
+      "label": "最前面的小牌子（可空）",
+      "default": "翻开就是一条视频",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.65,
+  "license": "MIT"
+}

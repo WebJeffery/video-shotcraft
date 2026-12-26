@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/brick-stack",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "积木搭起来",
+    "en": "Brick Stack"
+  },
+  "category": "compare",
+  "intents": [
+    "list",
+    "growth"
+  ],
+  "tags": [
+    "列清单 / 盘点几个",
+    "成长 / 升级 / 进度 / 坚持"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "一点点积累、搭起来的过程（习惯、系统、作品集）",
+  "speech": "每天一块小积木，30 天后就是一座塔。",
+  "examples": [
+    "examples/account.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一个账号是怎么搭起来的",
+      "type": "text"
+    },
+    {
+      "id": "blocks",
+      "label": "积木 JSON：从下往上 [\"…\"] 2–7 块",
+      "default": "[\"选定赛道\", \"固定栏目\", \"稳定更新\", \"沉淀模板\", \"做成产品\"]",
+      "type": "array"
+    },
+    {
+      "id": "top",
+      "label": "塔顶小旗（可空）",
+      "default": "🚩 起号成功",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.95,
+  "license": "MIT"
+}

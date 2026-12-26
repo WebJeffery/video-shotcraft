@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/pop-wall",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "波普版画墙",
+    "en": "Pop Wall"
+  },
+  "category": "compare",
+  "intents": [
+    "list",
+    "options"
+  ],
+  "tags": [
+    "列清单 / 盘点几个",
+    "多方案比较 / 选型 / 优先级"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "同一个东西印一面墙，最后有一格不一样（讲与众不同）",
+  "speech": "满屏都是一样的模板视频，你要做那个不一样的。",
+  "examples": [
+    "examples/same.json"
+  ],
+  "parameters": [
+    {
+      "id": "item",
+      "label": "被复制的东西（emoji 或 1–2 个字）",
+      "default": "🍌",
+      "type": "text"
+    },
+    {
+      "id": "odd",
+      "label": "不一样的那一格（emoji 或字）",
+      "default": "⭐",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "大字说明",
+      "default": "做得一样，就会被划走",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.2,
+  "license": "MIT"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/venn",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "维恩图",
+    "en": "Venn"
+  },
+  "category": "compare",
+  "intents": [
+    "compare",
+    "concept"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化",
+    "定义 / 讲一个概念"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "两三个圈的交集，讲「恰好在中间的那个」",
+  "speech": "你擅长的、喜欢的、别人需要的，交集就是你的选题。",
+  "examples": [
+    "examples/workflow.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "好用的 AI 工作流 = 三件事的交集",
+      "type": "text"
+    },
+    {
+      "id": "sets",
+      "label": "圈 JSON：2–3 个 [{label, items?: [\"…\"]}]",
+      "default": "[{\"label\": \"会提问\", \"items\": [\"说清目标\"]}, {\"label\": \"有素材\", \"items\": [\"笔记 / 资料\"]}, {\"label\": \"能复用\", \"items\": [\"存成 Skill\"]}]",
+      "type": "array"
+    },
+    {
+      "id": "center",
+      "label": "交集里的字",
+      "default": "自动化",
+      "type": "text"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.05,
+  "license": "MIT"
+}

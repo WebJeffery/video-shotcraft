@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/firefly-text",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "萤火聚字",
+    "en": "Firefly Text"
+  },
+  "category": "ideas",
+  "intents": [
+    "quote",
+    "number"
+  ],
+  "tags": [
+    "金句 / 观点 / 结论",
+    "一个关键数字"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "光点聚成一个词或数字，适合安静的强调",
+  "speech": "最后留下来的，只有两个字：坚持。",
+  "examples": [
+    "examples/burst.json"
+  ],
+  "parameters": [
+    {
+      "id": "text",
+      "label": "聚成的字（短，1–6 个字）",
+      "default": "10 万+",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "下面一句（可空）",
+      "default": "一个个小动作，聚成一次爆发",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.6,
+  "license": "MIT"
+}

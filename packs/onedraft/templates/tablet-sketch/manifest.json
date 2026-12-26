@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/tablet-sketch",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "平板速写",
+    "en": "Tablet Sketch"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept",
+    "demo"
+  ],
+  "tags": [
+    "定义 / 讲一个概念",
+    "演示操作（没有录屏时）"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "平板上边画边讲，画框、箭头和字",
+  "speech": "我画一下你就懂了：这边是输入，这边是输出。",
+  "examples": [
+    "examples/bot.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "画布顶上的标题（可空）",
+      "default": "Bot 是怎么接活的",
+      "type": "text"
+    },
+    {
+      "id": "nodes",
+      "label": "依次画出的框 JSON：[\"…\"] 2–5 个，自动用箭头连起来",
+      "default": "[\"你发一句话\", \"Bot 拆任务\", \"调用 Skill\", \"交付结果\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 10.95,
+  "license": "MIT"
+}

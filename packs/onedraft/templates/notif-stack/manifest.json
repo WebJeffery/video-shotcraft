@@ -1,0 +1,69 @@
+{
+  "id": "onedraft/notif-stack",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "通知轰炸",
+    "en": "Notif Stack"
+  },
+  "category": "ideas",
+  "intents": [
+    "pain",
+    "hook"
+  ],
+  "tags": [
+    "痛点 / 焦虑场景",
+    "开场钩子 / 片名"
+  ],
+  "tone": "科技",
+  "slot": "open",
+  "description": "通知一条条压下来，信息过载、被打扰",
+  "speech": "早上一睁眼，99+ 条消息。",
+  "examples": [
+    "examples/monday.json"
+  ],
+  "parameters": [
+    {
+      "id": "time",
+      "label": "锁屏时间",
+      "default": "09:41",
+      "type": "text"
+    },
+    {
+      "id": "date",
+      "label": "日期",
+      "default": "12月4日 星期五",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "通知 JSON：[{app, icon, text}]",
+      "default": "[{\"app\": \"邮件\", \"icon\": \"✉️\", \"text\": \"客户：方案今天能发吗？\"}, {\"app\": \"飞书\", \"icon\": \"💬\", \"text\": \"老板：周报写了吗\"}, {\"app\": \"日历\", \"icon\": \"📅\", \"text\": \"10:00 周会，还有 15 分钟\"}, {\"app\": \"微信\", \"icon\": \"🟢\", \"text\": \"工作群 99+ 条新消息\"}, {\"app\": \"提醒\", \"icon\": \"⏰\", \"text\": \"报销截止：今天\"}]",
+      "type": "array"
+    },
+    {
+      "id": "count",
+      "label": "最后未读数字",
+      "default": "128",
+      "type": "text"
+    },
+    {
+      "id": "punch",
+      "label": "最后一句（可空）",
+      "default": "每天早上都是这样？",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.55,
+  "license": "MIT"
+}

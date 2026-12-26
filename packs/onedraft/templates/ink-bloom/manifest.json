@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/ink-bloom",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "水墨晕开",
+    "en": "Ink Bloom"
+  },
+  "category": "ideas",
+  "intents": [
+    "quote",
+    "concept"
+  ],
+  "tags": [
+    "金句 / 观点 / 结论",
+    "定义 / 讲一个概念"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "中式、古意、哲理感的一句话",
+  "speech": "慢慢来，比较快。",
+  "examples": [
+    "examples/slow.json"
+  ],
+  "parameters": [
+    {
+      "id": "text",
+      "label": "竖排的字（一句，8–16 字最佳）",
+      "default": "慢慢来，比较快",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "落款小字（可空）",
+      "default": "作者 · 冬",
+      "type": "text"
+    },
+    {
+      "id": "seal",
+      "label": "印章字（1–2 字）",
+      "default": "随笔",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.94,
+  "license": "MIT"
+}

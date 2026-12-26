@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/split-flap",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "翻牌揭晓",
+    "en": "Split Flap"
+  },
+  "category": "data",
+  "intents": [
+    "number",
+    "hook"
+  ],
+  "tags": [
+    "一个关键数字",
+    "开场钩子 / 片名"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "翻牌一格格翻出答案，揭晓感",
+  "speech": "答案是：AI 剪辑。",
+  "examples": [
+    "examples/apex-downloads.json"
+  ],
+  "parameters": [
+    {
+      "id": "label",
+      "label": "上方小字",
+      "default": "Apex Dashboard 累计下载",
+      "type": "text"
+    },
+    {
+      "id": "value",
+      "label": "翻出来的内容（≤10 个字符最好看）",
+      "default": "68,000+",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "下方一句话（可空）",
+      "default": "一个人做的 Obsidian 插件",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.88,
+  "license": "MIT"
+}

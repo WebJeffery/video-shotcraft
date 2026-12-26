@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/tape-title",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "胶带大字",
+    "en": "Tape Title"
+  },
+  "category": "intro",
+  "intents": [
+    "hook",
+    "quote"
+  ],
+  "tags": [
+    "开场钩子 / 片名",
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "高级",
+  "slot": "open",
+  "description": "超粗大字压在胶带上，定格一个关键词",
+  "speech": "重点就一个词：自动化。",
+  "examples": [
+    "examples/ai-edit.json"
+  ],
+  "parameters": [
+    {
+      "id": "kicker",
+      "label": "上方小字（可空）",
+      "default": "这期只讲一件事",
+      "type": "text"
+    },
+    {
+      "id": "text",
+      "label": "大字（建议 2–8 个字）",
+      "default": "AI 剪辑",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "下方一句（可空）",
+      "default": "动效包装怎么做",
+      "type": "text"
+    },
+    {
+      "id": "tilt",
+      "label": "胶带倾斜角度",
+      "default": "-5",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 3.8,
+  "license": "MIT"
+}

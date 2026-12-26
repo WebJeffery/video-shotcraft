@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/kinetic-quote",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "金句搭建",
+    "en": "Kinetic Quote"
+  },
+  "category": "ideas",
+  "intents": [
+    "quote"
+  ],
+  "tags": [
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "一句话像砖块一样砌起来，适合有力量的观点",
+  "speech": "工具会过时，但搭系统的能力不会。",
+  "examples": [
+    "examples/coworker.json"
+  ],
+  "parameters": [
+    {
+      "id": "lines",
+      "label": "垫底的句子 JSON：[..]，从下往上搭，2–5 句",
+      "default": "[\"每天花 10 分钟\", \"把重复的事写成提示词\", \"再把提示词交给定时任务\"]",
+      "type": "array"
+    },
+    {
+      "id": "final",
+      "label": "最后站在上面的一句",
+      "default": "你就有了一个不下班的同事",
+      "type": "text"
+    },
+    {
+      "id": "keywords",
+      "label": "重点词 JSON：[..]（可空）",
+      "default": "[\"定时任务\", \"不下班\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.2,
+  "license": "MIT"
+}

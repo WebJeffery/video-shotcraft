@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/detective-board",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "线索板",
+    "en": "Detective Board"
+  },
+  "category": "process",
+  "intents": [
+    "cause",
+    "evidence"
+  ],
+  "tags": [
+    "原因分析 / 推导 / 拆问题",
+    "证据 / 辟谣 / 核对 / 揭秘"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "几条线索用红线连起来，推出一个结论",
+  "speech": "播放量低、完播率低、点赞也低，线索都指向一个地方：开头。",
+  "examples": [
+    "examples/bot-off-track.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "为什么你的 Bot 总跑偏？",
+      "type": "text"
+    },
+    {
+      "id": "center",
+      "label": "中心结论",
+      "default": "顺序错了",
+      "type": "text"
+    },
+    {
+      "id": "clues",
+      "label": "线索 JSON：[{text}]，3–6 条",
+      "default": "[{\"text\": \"一上来就设定时任务\"}, {\"text\": \"没先跑通一次\"}, {\"text\": \"技能没教会\"}, {\"text\": \"记忆没打开\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.78,
+  "license": "MIT"
+}

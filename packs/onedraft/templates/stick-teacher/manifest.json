@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/stick-teacher",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "火柴人讲解",
+    "en": "Stick Teacher"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept",
+    "list"
+  ],
+  "tags": [
+    "定义 / 讲一个概念",
+    "列清单 / 盘点几个"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "火柴人拿教鞭一条条讲要点",
+  "speech": "写开头记住三点。",
+  "examples": [
+    "examples/hook.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "白板标题（可空）",
+      "default": "开头三秒要做到",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "要点 JSON：[\"…\"] 2–5 条",
+      "default": "[\"让人停下来\", \"让人看懂\", \"让人想看完\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.05,
+  "license": "MIT"
+}

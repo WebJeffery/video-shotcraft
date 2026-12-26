@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/text-flash-cuts",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "文字闪切",
+    "en": "Text Flash Cuts"
+  },
+  "category": "intro",
+  "intents": [
+    "hook",
+    "fun",
+    "turn"
+  ],
+  "tags": [
+    "开场钩子 / 片名",
+    "节奏点 / 调侃 / 情绪起伏",
+    "转场 / 章节切换"
+  ],
+  "tone": "高级",
+  "slot": "open",
+  "description": "一句一闪、硬切推进，强节奏",
+  "speech": "不是工具不行，是你不会用。",
+  "examples": [
+    "examples/night.json",
+    "examples/relay-paper.json",
+    "examples/relay.json"
+  ],
+  "parameters": [
+    {
+      "id": "words",
+      "label": "依次闪出的词 JSON：[\"…\"] 3–8 个",
+      "default": "[\"一个提示词\", \"一个 Skill\", \"一个定时任务\", \"一整晚\"]",
+      "type": "array"
+    },
+    {
+      "id": "final",
+      "label": "最后停住的一句",
+      "default": "它替你干完了",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "每个词停几秒",
+      "default": "0.55",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [
+    "mode"
+  ],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.91,
+  "license": "MIT"
+}

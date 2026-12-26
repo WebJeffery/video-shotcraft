@@ -1,0 +1,522 @@
+{
+  "id": "onedraft",
+  "upstream": "https://github.com/WebJeffery/onedraft",
+  "revision": "bfeae9e7070f365612d4288782af1b4b79842a59",
+  "license": "MIT",
+  "author": "Rae Pam",
+  "styles": [
+    {
+      "name": "art-deco",
+      "label": "装饰艺术",
+      "desc": "墨绿底、香槟金双线边框、角落扇形、底部放射光、宋体宽字距标题。适合高级感、榜单、颁奖式盘点。",
+      "cat": "其他"
+    },
+    {
+      "name": "bauhaus",
+      "label": "包豪斯",
+      "desc": "暖米色底、红黄蓝三原色 + 黑、几何大圆块、方角粗线。适合设计感强的框架、对比、方法论。",
+      "cat": "其他"
+    },
+    {
+      "name": "botoffice",
+      "label": "BotOffice 纸感红",
+      "desc": "品牌主风格：暖纸色底 + 墨黑粗描边 + 硬投影 + 樱桃红点缀（和 botoffice.ai、BotOffice 办公室同一套色）。片头片尾、讲产品、讲观点用。",
+      "cat": "其他"
+    },
+    {
+      "name": "botoffice-night",
+      "label": "BotOffice 夜班",
+      "desc": "深紫夜色方格底（对应 BotOffice「下班后办公室还在加班」的夜景），手机 / 远程 / 收尾段落用；标题白字，卡片仍是白底黑字。",
+      "cat": "其他"
+    },
+    {
+      "name": "collage-zine",
+      "label": "拼贴杂志",
+      "desc": "暖白报纸底 + 细颗粒，黑粗体字，白卡片配朱红错位硬投影，黄色胶带划重点。适合 AI 工具教程、包装感强的口播。来源：对标「Codex 包装视频自动剪辑动效」（只取风格特征，重新实现）。",
+      "cat": "其他"
+    },
+    {
+      "name": "editorial-serif",
+      "label": "文学社论",
+      "desc": "深墨绿底、金线描边卡片、米白字、金黄强调、宋体大标题，像一份讲究的杂志社论。适合观点、金句、人文话题。",
+      "cat": "其他"
+    },
+    {
+      "name": "film-noir",
+      "label": "黑白胶片",
+      "desc": "暗灰底、胶片颗粒和暗角、纯白字、一道血红强调。适合悬念开场、反转、\"真相是……\"类内容。",
+      "cat": "其他"
+    },
+    {
+      "name": "glass-gradient",
+      "label": "渐变玻璃",
+      "desc": "浅灰蓝底 + 左上淡蓝、右下淡粉两团柔光，半透明磨砂白卡、深蓝字。适合年轻向、潮流工具、产品发布。12-04 改：背景和「玻璃产品展示」版式一致。",
+      "cat": "其他"
+    },
+    {
+      "name": "handdrawn-notes",
+      "label": "手绘标注",
+      "desc": "纸面点阵、手写楷体、荧光笔、抖动线条。常用默认风格。",
+      "cat": "其他"
+    },
+    {
+      "name": "keynote",
+      "label": "发布会",
+      "desc": "纯黑舞台、大号白字、一圈柔和的彩色光晕、细描边卡片。适合产品发布、重大更新、金句收尾。",
+      "cat": "其他"
+    },
+    {
+      "name": "line-art",
+      "label": "黑金细线",
+      "desc": "黑底香槟金细线，干净克制的极简图解。适合概念图解、框架讲解。",
+      "cat": "其他"
+    },
+    {
+      "name": "neo-brutal",
+      "label": "米白粗描边",
+      "desc": "米白点阵底、黑粗描边圆角卡 + 硬投影、荧光黄标题。原「黑黄粗描边」，12-04 改名。来源：对标拆解 01（只取风格特征，重新实现）。",
+      "cat": "其他"
+    },
+    {
+      "name": "neo-brutal-yellow",
+      "label": "黑黄粗描边",
+      "desc": "整屏荧光黄底、黑粗描边白卡 + 硬投影、粉色荧光笔。来源：对标拆解 01（只取风格特征，重新实现）。",
+      "cat": "其他"
+    },
+    {
+      "name": "peach-studio",
+      "label": "杏桃工作室",
+      "desc": "杏桃渐变底 + 点阵、磨砂浅杏卡片、四角裁切线、黑色超粗黑体压在倾斜橙胶带上、红色细线点缀，适合 AI 工具教程、动效包装、剪辑类内容。来源：对标拆解（只取风格特征，重新实现）。",
+      "cat": "其他"
+    },
+    {
+      "name": "swiss",
+      "label": "瑞士排版",
+      "desc": "米灰底、黑字、一抹正红、细线方格、零装饰。适合干净的观点、数据、信息讲解。",
+      "cat": "其他"
+    },
+    {
+      "name": "warm-cinema",
+      "label": "暖纸电影感",
+      "desc": "米白暖纸 + 柔和暗角、衬线中文标题、单一橙色强调、细线卡片和黑色代码窗，适合全动画独白、经验分享、AI 方法讲解。来源：对标拆解（只取风格特征，重新实现）。",
+      "cat": "其他"
+    },
+    {
+      "name": "warm-notebook",
+      "label": "暖纸点点本",
+      "desc": "米白点点笔记本纸（和竖版录屏装饰框同一种纸）、衬线中文标题、单一橙色强调、细线卡片和黑色代码窗，适合全动画独白、经验分享、AI 方法讲解。由暖纸电影感改来（12-04 晚：从暖纸故事那版改成点点笔记本纸的背景）。",
+      "cat": "其他"
+    },
+    {
+      "name": "watercolor",
+      "label": "水彩",
+      "desc": "暖白纸、晕染色块、柔和蓝绿和橙、轻微抖动的手写线。适合温柔的情绪段、生活方式、读书分享。",
+      "cat": "其他"
+    }
+  ],
+  "intents": [
+    {
+      "id": "hook",
+      "name": "开场钩子 / 片名",
+      "signal": "第 1–2 句；反常识、结果先行、抛问题、亮片名",
+      "picks": [
+        "frame-break",
+        "tape-title",
+        "collage-title",
+        "frame-question",
+        "variety-pop",
+        "ransom-title",
+        "text-flash-cuts",
+        "spy-titles",
+        "synthwave-title",
+        "anime-dash",
+        "sticker-slap",
+        "kino-montage",
+        "impasto-strokes",
+        "woodcut-carve",
+        "series-open",
+        "travel-poster",
+        "trailer",
+        "multi-cursor"
+      ]
+    },
+    {
+      "id": "agenda",
+      "name": "预告本期内容",
+      "signal": "「今天讲 3 件事」「这期分几步」",
+      "picks": [
+        "agenda-flash",
+        "news-package",
+        "game-show",
+        "sketchnote-map",
+        "stained-window",
+        "soft-icons"
+      ]
+    },
+    {
+      "id": "pain",
+      "name": "痛点 / 焦虑场景",
+      "signal": "「你是不是也…」「每天都…」「越…越…」",
+      "picks": [
+        "notif-stack",
+        "pain-solution",
+        "silhouette-beat",
+        "vhs-tape",
+        "countdown",
+        "thermal-camera",
+        "comic-panels",
+        "manga-moment",
+        "office-helper",
+        "mood-forecast"
+      ]
+    },
+    {
+      "id": "concept",
+      "name": "定义 / 讲一个概念",
+      "signal": "「X 是什么」「所谓 X，就是…」",
+      "picks": [
+        "definition-card",
+        "term-chain",
+        "retro-lesson",
+        "chalk-board",
+        "stick-teacher",
+        "tablet-sketch",
+        "marker-words",
+        "glass-hero",
+        "gilded-initial",
+        "ink-bloom",
+        "shape-morph",
+        "liquid-morph",
+        "prompt-form"
+      ]
+    },
+    {
+      "id": "list",
+      "name": "列清单 / 盘点几个",
+      "signal": "「5 个工具」「三个方法」「第一…第二…」",
+      "picks": [
+        "numbered-list",
+        "term-chain",
+        "boil-list",
+        "pastel-picks",
+        "receipt",
+        "quest-list",
+        "sticker-slap",
+        "brick-stack",
+        "soft-icons",
+        "stained-window",
+        "pop-wall",
+        "museum-exhibit",
+        "tool-card"
+      ]
+    },
+    {
+      "id": "compare",
+      "name": "二选一对比 / 前后变化",
+      "signal": "「A vs B」「用之前 / 用之后」「错误 vs 正确」",
+      "picks": [
+        "compare-card",
+        "before-after",
+        "ab-split",
+        "satellite-briefing",
+        "scoreboard",
+        "score-gauge",
+        "sticker-swap",
+        "venn",
+        "scope-wave",
+        "sketch-to-real"
+      ]
+    },
+    {
+      "id": "options",
+      "name": "多方案比较 / 选型 / 优先级",
+      "signal": "「这几个怎么选」「先做哪个」",
+      "picks": [
+        "option-wall",
+        "briefing-board",
+        "quadrant",
+        "radar",
+        "spreadsheet",
+        "pixel-rpg",
+        "pop-wall"
+      ]
+    },
+    {
+      "id": "number",
+      "name": "一个关键数字",
+      "signal": "句子里有一个最重要的数字 / 金额 / 时长 / 百分比",
+      "picks": [
+        "hero-stat",
+        "dual-stat",
+        "firefly-text",
+        "split-flap",
+        "microscope-zoom",
+        "map-explainer",
+        "kino-montage",
+        "score-gauge",
+        "hud-lock"
+      ]
+    },
+    {
+      "id": "trend",
+      "name": "数据趋势 / 占比 / 排名 / 规模",
+      "signal": "多个数字、「从 X 涨到 Y」「每 10 个人里有 3 个」「谁反超」",
+      "picks": [
+        "data-story",
+        "data-bar",
+        "pen-plotter",
+        "pictogram-count",
+        "pictogram-beats",
+        "data-blocks",
+        "data-stripes",
+        "agent-sim",
+        "long-pan",
+        "funnel",
+        "transit-map",
+        "scale-zoom",
+        "iso-crowd"
+      ]
+    },
+    {
+      "id": "process",
+      "name": "流程 / 步骤 / 工作流",
+      "signal": "「第一步…然后…最后」「整个流程是」",
+      "picks": [
+        "workflow-flow",
+        "whiteboard-flow",
+        "assembly-steps",
+        "assembly-line",
+        "instruction-manual",
+        "route-map",
+        "station-path",
+        "iso-journey",
+        "one-line",
+        "recipe",
+        "origami-fold",
+        "pixel-quest",
+        "desktop-flythrough",
+        "multi-cursor"
+      ]
+    },
+    {
+      "id": "structure",
+      "name": "框架 / 层级 / 组成 / 原理",
+      "signal": "「由几部分组成」「底层是」「背后其实是」",
+      "picks": [
+        "framework",
+        "isometric-stack",
+        "exploded",
+        "teardown",
+        "cutaway",
+        "xray-reveal",
+        "precise-mechanism",
+        "logic-tree",
+        "cycle",
+        "popup-book",
+        "sketchnote-map",
+        "riso-layers",
+        "lidar-survey"
+      ]
+    },
+    {
+      "id": "cause",
+      "name": "原因分析 / 推导 / 拆问题",
+      "signal": "「为什么」「因为…所以…」「问题出在」",
+      "picks": [
+        "proof-steps",
+        "math-derive",
+        "fishbone",
+        "logic-tree",
+        "detective-board",
+        "flow-field",
+        "precise-mechanism",
+        "telestrator"
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "证据 / 辟谣 / 核对 / 揭秘",
+      "signal": "「网上都说…其实」「我查了原文」「真相是」",
+      "picks": [
+        "archive-lighttable",
+        "evidence-timeline",
+        "case-file",
+        "security-xray",
+        "xray-reveal",
+        "lidar-survey",
+        "radar-scan",
+        "hud-lock",
+        "thermal-camera"
+      ]
+    },
+    {
+      "id": "demo",
+      "name": "演示操作（没有录屏时）",
+      "signal": "讲怎么点、怎么用，但这句没安排录屏",
+      "picks": [
+        "browser-demo",
+        "terminal",
+        "chat-thread",
+        "ui-morph",
+        "living-screencast",
+        "desktop-flythrough",
+        "office-helper",
+        "tablet-sketch"
+      ]
+    },
+    {
+      "id": "story",
+      "name": "讲故事 / 场景 / 人物",
+      "signal": "「有个朋友」「那天晚上」「我第一次…」",
+      "picks": [
+        "comic-panels",
+        "manga-moment",
+        "crayon-page",
+        "shadow-play",
+        "pen-wash",
+        "ukiyo-scroll",
+        "travel-poster",
+        "rubber-sign",
+        "portal-worlds",
+        "tilt-shift",
+        "iso-crowd",
+        "dither-print",
+        "vhs-tape",
+        "newsreel"
+      ]
+    },
+    {
+      "id": "quote",
+      "name": "金句 / 观点 / 结论",
+      "signal": "一句话能单独截图转发；段落收尾的判断",
+      "picks": [
+        "quote-card",
+        "kinetic-quote",
+        "aurora-quote",
+        "firefly-text",
+        "woodcut-carve",
+        "ink-bloom",
+        "scratch-film",
+        "double-exposure",
+        "impasto-strokes",
+        "gilded-initial",
+        "marker-words",
+        "tape-title",
+        "ransom-title"
+      ]
+    },
+    {
+      "id": "news",
+      "name": "新闻 / 资讯 / 发布",
+      "signal": "「刚刚」「昨天 X 发布了」「今天 AI 圈」",
+      "picks": [
+        "breaking-news",
+        "news-headline",
+        "caption-news",
+        "news-package",
+        "newsreel",
+        "radar-scan"
+      ]
+    },
+    {
+      "id": "growth",
+      "name": "成长 / 升级 / 进度 / 坚持",
+      "signal": "「从 0 到 1」「升级了」「一年后」",
+      "picks": [
+        "pixel-rpg",
+        "pixel-quest",
+        "quest-list",
+        "brick-stack",
+        "score-gauge",
+        "agent-sim",
+        "data-blocks",
+        "timeline",
+        "station-path",
+        "mood-forecast"
+      ]
+    },
+    {
+      "id": "time",
+      "name": "时间线 / 历程",
+      "signal": "年份、「后来」「这三年」",
+      "picks": [
+        "timeline",
+        "evidence-timeline",
+        "transit-map",
+        "long-pan",
+        "ukiyo-scroll",
+        "city-symphony",
+        "station-path"
+      ]
+    },
+    {
+      "id": "fun",
+      "name": "节奏点 / 调侃 / 情绪起伏",
+      "signal": "反转、吐槽、玩梗、语气词多的句子",
+      "picks": [
+        "variety-pop",
+        "game-show",
+        "microgame",
+        "rubber-sign",
+        "sticker-swap",
+        "portal-worlds",
+        "office-helper",
+        "silhouette-beat",
+        "text-flash-cuts"
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "转场 / 章节切换",
+      "signal": "每章第一句；「接下来」「说完 A 再说 B」",
+      "picks": [
+        "chapter-bar",
+        "color-wipe",
+        "station-path",
+        "camera-journey",
+        "text-flash-cuts",
+        "shape-morph",
+        "liquid-morph"
+      ]
+    },
+    {
+      "id": "recap",
+      "name": "回顾总结",
+      "signal": "「总结一下」「记住这三点」",
+      "picks": [
+        "recap",
+        "sketchnote-map",
+        "stained-window",
+        "chalk-board",
+        "case-file",
+        "receipt",
+        "ransom-title"
+      ]
+    },
+    {
+      "id": "cta",
+      "name": "引导关注 / 导流 / 下期",
+      "signal": "「关注」「评论区」「下期」「领取」",
+      "picks": [
+        "guide-card",
+        "trailer",
+        "brand-outro"
+      ]
+    },
+    {
+      "id": "over",
+      "name": "叠在录屏 / 实拍上",
+      "signal": "这句是 screen 或 aroll，但想加一层信息",
+      "picks": [
+        "collage-card",
+        "side-tags",
+        "screen-annotate",
+        "telestrator",
+        "vertical-frame",
+        "ab-split",
+        "agenda-flash",
+        "color-wipe"
+      ]
+    }
+  ]
+}

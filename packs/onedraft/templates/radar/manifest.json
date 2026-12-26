@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/radar",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "雷达图",
+    "en": "Radar"
+  },
+  "category": "compare",
+  "intents": [
+    "options"
+  ],
+  "tags": [
+    "多方案比较 / 选型 / 优先级"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "多维能力对比（3–8 项）",
+  "speech": "从速度、质量、价格、易用、生态五个维度比一比。",
+  "examples": [
+    "examples/writing.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "Claude vs GPT：写作能力对比",
+      "type": "text"
+    },
+    {
+      "id": "axes",
+      "label": "维度 JSON：[{label, a: 0–10, b?: 0–10}]，3–8 个",
+      "default": "[{\"label\": \"长文逻辑\", \"a\": 9, \"b\": 7}, {\"label\": \"中文语感\", \"a\": 8, \"b\": 7}, {\"label\": \"听指令\", \"a\": 9, \"b\": 8}, {\"label\": \"联网搜索\", \"a\": 6, \"b\": 9}, {\"label\": \"出图\", \"a\": 3, \"b\": 9}, {\"label\": \"上下文\", \"a\": 9, \"b\": 7}]",
+      "type": "array"
+    },
+    {
+      "id": "names",
+      "label": "两组名字 JSON：{a, b}（只有一组就只填 a）",
+      "default": "{\"a\": \"Claude\", \"b\": \"GPT\"}",
+      "type": "object"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.0,
+  "license": "MIT"
+}

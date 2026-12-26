@@ -1,0 +1,69 @@
+{
+  "id": "onedraft/framework",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "框架图",
+    "en": "Framework"
+  },
+  "category": "process",
+  "intents": [
+    "structure"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "讲一个方法论框架的几个部分（PARA、5W1H）",
+  "speech": "PARA 就四个格子：项目、领域、资源、归档。",
+  "examples": [
+    "examples/content-cycle.json",
+    "examples/learning-pyramid.json",
+    "examples/para-quadrant.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "PARA：四个文件夹管好所有笔记",
+      "type": "text"
+    },
+    {
+      "id": "mode",
+      "label": "pyramid 金字塔 / quadrant 四象限 / cycle 循环",
+      "default": "quadrant",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "条目 JSON：[{text, sub?}]；金字塔从上到下 3–5 层；四象限按 右上、左上、左下、右下；循环 3–6 个",
+      "default": "[{\"text\": \"Projects\", \"sub\": \"有截止日期的项目\"}, {\"text\": \"Areas\", \"sub\": \"长期负责的领域\"}, {\"text\": \"Resources\", \"sub\": \"感兴趣的资料\"}, {\"text\": \"Archives\", \"sub\": \"已完成 / 不再活跃\"}]",
+      "type": "array"
+    },
+    {
+      "id": "axes",
+      "label": "四象限坐标轴 JSON：{x:[左,右], y:[下,上]}（可空）",
+      "default": "{}",
+      "type": "text"
+    },
+    {
+      "id": "highlight",
+      "label": "红笔圈出第几个（0 = 不圈）",
+      "default": "1",
+      "type": "number"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.7,
+  "license": "MIT"
+}

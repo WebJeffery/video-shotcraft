@@ -1,0 +1,73 @@
+{
+  "id": "onedraft/quadrant",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "四象限矩阵",
+    "en": "Quadrant"
+  },
+  "category": "compare",
+  "intents": [
+    "options"
+  ],
+  "tags": [
+    "多方案比较 / 选型 / 优先级"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "两条轴分四类，讲优先级 / 分类",
+  "speech": "重要又紧急的先做，不重要不紧急的直接删。",
+  "examples": [
+    "examples/tools.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "这些 AI 工具，先学哪个",
+      "type": "text"
+    },
+    {
+      "id": "x",
+      "label": "横轴 JSON：{low, high, name?}",
+      "default": "{\"low\": \"难上手\", \"high\": \"好上手\", \"name\": \"上手难度\"}",
+      "type": "object"
+    },
+    {
+      "id": "y",
+      "label": "纵轴 JSON：{low, high, name?}",
+      "default": "{\"low\": \"用处小\", \"high\": \"用处大\", \"name\": \"价值\"}",
+      "type": "object"
+    },
+    {
+      "id": "quads",
+      "label": "四个象限名 JSON：[右上, 左上, 左下, 右下]（可空）",
+      "default": "[\"马上学\", \"值得啃\", \"先放着\", \"随手用\"]",
+      "type": "array"
+    },
+    {
+      "id": "items",
+      "label": "点 JSON：[{label, x: 0–1, y: 0–1, hl?: true}]",
+      "default": "[{\"label\": \"Claude\", \"x\": 0.82, \"y\": 0.86, \"hl\": true}, {\"label\": \"Cursor\", \"x\": 0.38, \"y\": 0.78}, {\"label\": \"剪映\", \"x\": 0.9, \"y\": 0.44}, {\"label\": \"Notion AI\", \"x\": 0.64, \"y\": 0.3}, {\"label\": \"Midjourney\", \"x\": 0.3, \"y\": 0.4}]",
+      "type": "array"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.65,
+  "license": "MIT"
+}

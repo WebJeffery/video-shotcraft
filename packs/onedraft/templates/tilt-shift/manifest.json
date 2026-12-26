@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/tilt-shift",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "移轴微缩",
+    "en": "Tilt Shift"
+  },
+  "category": "story",
+  "intents": [
+    "story"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "移轴小世界俯视，讲一个场景里同时发生的几件事",
+  "speech": "在这个小镇里，每个人都在做自己的小生意。",
+  "examples": [
+    "examples/day.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "你的一天，在 AI 眼里是这样",
+      "type": "text"
+    },
+    {
+      "id": "spots",
+      "label": "沿路的地点 JSON：[\"…\"] 2–6 个",
+      "default": "[\"起床\", \"开会\", \"写稿\", \"剪辑\", \"下班\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.1,
+  "license": "MIT"
+}

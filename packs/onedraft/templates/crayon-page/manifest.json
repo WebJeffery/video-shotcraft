@@ -1,0 +1,43 @@
+{
+  "id": "onedraft/crayon-page",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "蜡笔绘本页",
+    "en": "Crayon Page"
+  },
+  "category": "story",
+  "intents": [
+    "story"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "温暖的小故事、童年回忆、简单的愿景",
+  "speech": "我想要的生活很简单：一间小房子，每天写点东西。",
+  "examples": [
+    "examples/helper.json"
+  ],
+  "parameters": [
+    {
+      "id": "lines",
+      "label": "故事 JSON：[\"…\"] 1–3 行",
+      "default": "[\"小花每天都想做一条视频，\", \"可是每次都剪到半夜。\", \"有一天，她找到了一个好帮手。\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 9.0,
+  "license": "MIT"
+}

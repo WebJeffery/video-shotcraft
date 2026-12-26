@@ -1,0 +1,79 @@
+{
+  "id": "onedraft/vertical-frame",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "竖版装饰框",
+    "en": "Vertical Frame"
+  },
+  "category": "demo",
+  "intents": [
+    "over"
+  ],
+  "tags": [
+    "叠在录屏 / 实拍上"
+  ],
+  "tone": "纸感",
+  "slot": "over",
+  "description": "把横版素材装进竖版装饰框（工作台自动用）",
+  "speech": "（横版录屏放进竖版时自动加）",
+  "examples": [
+    "examples/example-apex.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "竖版标题（可含 \\n 手动换行）",
+      "default": "Apex 数据库：\n5 种视图 + 自动分组",
+      "type": "text"
+    },
+    {
+      "id": "subtitle",
+      "label": "副标题 / 栏目名（可空）",
+      "default": "Obsidian 插件教程",
+      "type": "text"
+    },
+    {
+      "id": "brand",
+      "label": "底部署名（可空）",
+      "default": "@你的账号名",
+      "type": "text"
+    },
+    {
+      "id": "frame",
+      "label": "装饰框款式：tape 手帐胶带 / notebook 笔记本 / sticky 便利贴 / polaroid 拍立得",
+      "default": "tape",
+      "type": "text"
+    },
+    {
+      "id": "title_mode",
+      "label": "标题：html 由本模板绘制 / jianying 只留位置，标题用剪映花字",
+      "default": "html",
+      "type": "text"
+    },
+    {
+      "id": "palette",
+      "label": "背景配色：cream 奶油 / mint 薄荷 / sakura 樱花 / sky 天空蓝 / kraft 牛皮纸 / night 夜间",
+      "default": "cream",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "拍立得下沿的手写说明（可空，仅 polaroid）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "window",
+      "label": "录屏窗口 JSON：{x,y,w,h}（画布像素）",
+      "default": "{\"x\":40,\"y\":470,\"w\":1000,\"h\":750}",
+      "type": "object"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "9x16",
+  "seconds": 2.0,
+  "license": "MIT"
+}

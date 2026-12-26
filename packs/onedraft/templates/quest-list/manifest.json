@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/quest-list",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "任务清单",
+    "en": "Quest List"
+  },
+  "category": "compare",
+  "intents": [
+    "list",
+    "growth"
+  ],
+  "tags": [
+    "列清单 / 盘点几个",
+    "成长 / 升级 / 进度 / 坚持"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "任务清单逐个打勾，有闯关感",
+  "speech": "今天的任务：写稿、录音、剪辑，全部完成。",
+  "examples": [
+    "examples/ai-newbie.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "新手村任务：学会用 AI",
+      "type": "text"
+    },
+    {
+      "id": "level",
+      "label": "等级徽章文字",
+      "default": "Lv.1",
+      "type": "text"
+    },
+    {
+      "id": "quests",
+      "label": "任务 JSON：[{text, xp?}]，3–6 条",
+      "default": "[{\"text\": \"注册一个 AI 账号\", \"xp\": 50}, {\"text\": \"问出第一个好问题\", \"xp\": 100}, {\"text\": \"让 AI 帮你写一封邮件\", \"xp\": 150}, {\"text\": \"搭一个自动化工作流\", \"xp\": 300}]",
+      "type": "array"
+    },
+    {
+      "id": "done",
+      "label": "完成了几条（从上往下打勾）",
+      "default": "3",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.3,
+  "license": "MIT"
+}

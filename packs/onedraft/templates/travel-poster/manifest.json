@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/travel-poster",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "旅行海报",
+    "en": "Travel Poster"
+  },
+  "category": "intro",
+  "intents": [
+    "hook",
+    "story"
+  ],
+  "tags": [
+    "开场钩子 / 片名",
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "复古",
+  "slot": "open",
+  "description": "讲一个地方、一次出发",
+  "speech": "这期，我们去大理。",
+  "examples": [
+    "examples/island.json"
+  ],
+  "parameters": [
+    {
+      "id": "place",
+      "label": "大字（地名 / 目的地）",
+      "default": "OneDraft 岛",
+      "type": "text"
+    },
+    {
+      "id": "tagline",
+      "label": "上方小字",
+      "default": "下一站：",
+      "type": "text"
+    },
+    {
+      "id": "date",
+      "label": "底部小字（可空）",
+      "default": "2026 · 冬季开航",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.6,
+  "license": "MIT"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "onedraft/spreadsheet",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "表格动画",
+    "en": "Spreadsheet"
+  },
+  "category": "compare",
+  "intents": [
+    "options",
+    "trend"
+  ],
+  "tags": [
+    "多方案比较 / 选型 / 优先级",
+    "数据趋势 / 占比 / 排名 / 规模"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "表格逐行填，最后翻出藏起来的一列让结论反转",
+  "speech": "看价格它最便宜，但算上时间成本，它最贵。",
+  "examples": [
+    "examples/simpson.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "只看总数，你会选错",
+      "type": "text"
+    },
+    {
+      "id": "columns",
+      "label": "表头 JSON：[\"…\"] 2–6 列",
+      "default": "[\"方案\", \"总转化\", \"新粉转化\", \"老粉转化\"]",
+      "type": "array"
+    },
+    {
+      "id": "rows",
+      "label": "行 JSON：[[…], …] 2–6 行",
+      "default": "[[\"A\", \"8%\", \"12%\", \"6%\"], [\"B\", \"10%\", \"9%\", \"5%\"]]",
+      "type": "array"
+    },
+    {
+      "id": "hidden",
+      "label": "先藏起来、后面才打开的列（从 0 数，可空）",
+      "default": "2",
+      "type": "text"
+    },
+    {
+      "id": "highlight",
+      "label": "要高亮的格子 JSON：[[行, 列], …]（从 0 数，可空）",
+      "default": "[[0, 2], [0, 3]]",
+      "type": "array"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "拆开一看，A 每一组都更好",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.2,
+  "license": "MIT"
+}

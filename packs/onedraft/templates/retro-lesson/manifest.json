@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/retro-lesson",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "老科普小课堂",
+    "en": "Retro Lesson"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept"
+  ],
+  "tags": [
+    "定义 / 讲一个概念"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "老科普片口吻讲一个知识点，轻松有梗",
+  "speech": "小朋友们，今天我们来认识一下什么叫 API。",
+  "examples": [
+    "examples/hallu.json"
+  ],
+  "parameters": [
+    {
+      "id": "kicker",
+      "label": "片头小字",
+      "default": "知识小课堂",
+      "type": "text"
+    },
+    {
+      "id": "title",
+      "label": "这节讲什么",
+      "default": "为什么 AI 会一本正经地胡说",
+      "type": "text"
+    },
+    {
+      "id": "points",
+      "label": "要点 JSON：[\"…\"] 2–4 条",
+      "default": "[\"它在猜下一个字\", \"猜得像，不等于对\", \"给它资料，它就少猜\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.9,
+  "license": "MIT"
+}

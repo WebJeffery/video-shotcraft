@@ -1,0 +1,50 @@
+{
+  "id": "onedraft/agenda-flash",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "目录快闪",
+    "en": "Agenda Flash"
+  },
+  "category": "intro",
+  "intents": [
+    "agenda"
+  ],
+  "tags": [
+    "预告本期内容"
+  ],
+  "tone": "高级",
+  "slot": "open",
+  "description": "开头 5 秒用超大字砸出本期 2–4 个环节",
+  "speech": "这期就三件事：装插件、写导演 Skill、让它复用。",
+  "examples": [
+    "examples/overlay.json",
+    "examples/workbuddy.json"
+  ],
+  "parameters": [
+    {
+      "id": "items",
+      "label": "环节 JSON：[\"环节 1\", \"环节 2\", …]（建议 2–4 个，每个 ≤8 字）",
+      "default": "[\"剪辑插件安装\", \"导演 SKILL\", \"复用 SKILL\"]",
+      "type": "array"
+    },
+    {
+      "id": "per",
+      "label": "每个环节停几秒",
+      "default": "1.2",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper（自带动感暗底）/ green（只有大字，叠在素材上）/ white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 2.5,
+  "license": "MIT"
+}

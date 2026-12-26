@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/transit-map",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "线路图生长",
+    "en": "Transit Map"
+  },
+  "category": "data",
+  "intents": [
+    "trend",
+    "time"
+  ],
+  "tags": [
+    "数据趋势 / 占比 / 排名 / 规模",
+    "时间线 / 历程"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "线路一条条长出来，讲扩张 / 版图变大",
+  "speech": "从一个账号开始，现在长成了五条产品线。",
+  "examples": [
+    "examples/net.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "我的知识网络，三年长成这样",
+      "type": "text"
+    },
+    {
+      "id": "lines",
+      "label": "线路 JSON：[{name, stations: [\"…\"]}] 1–5 条",
+      "default": "[{\"name\": \"AI 工具\", \"stations\": [\"ChatGPT\", \"Claude\", \"Cursor\", \"Agent\"]}, {\"name\": \"剪辑\", \"stations\": [\"剪映\", \"字幕\", \"版式\", \"自动化\"]}, {\"name\": \"写作\", \"stations\": [\"笔记\", \"选题\", \"文案\", \"Skill\"]}]",
+      "type": "array"
+    },
+    {
+      "id": "years",
+      "label": "年份范围 JSON：[开始, 结束]（可空）",
+      "default": "[2023, 2026]",
+      "type": "array"
+    },
+    {
+      "id": "total",
+      "label": "右下角总数（可空，如 21 条线）",
+      "default": "12 站",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.08,
+  "license": "MIT"
+}

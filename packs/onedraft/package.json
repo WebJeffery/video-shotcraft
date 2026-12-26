@@ -1,0 +1,7 @@
+{
+  "name": "@video-shotcraft/onedraft",
+  "private": true,
+  "type": "module",
+  "scripts": { "motion": "node runtime/motion.mjs" },
+  "dependencies": { "gsap": "3.15.1", "playwright": "1.62.0" }
+}

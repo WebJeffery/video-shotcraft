@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/bo-fan",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·工具卡扇形",
+    "en": "Bo Fan"
+  },
+  "category": "compare",
+  "intents": [
+    "list"
+  ],
+  "tags": [
+    "列清单 / 盘点几个"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "盘点几个工具 / 产品：卡片叠成一摞再扇形展开，最后一张（主推的）跳出来",
+  "speech": "我每天用的就这 4 个工具。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "我常用的 4 个工具",
+      "type": "text"
+    },
+    {
+      "id": "tools",
+      "label": "工具 JSON：[{name, desc, letter?, color?}]（3–5 个；最后一个会跳出来）",
+      "default": "[{\"name\": \"Claude\", \"desc\": \"写稿 · 拆解\", \"color\": \"pink\"}, {\"name\": \"剪映\", \"desc\": \"剪辑 · 字幕\", \"color\": \"yellow\"}, {\"name\": \"Obsidian\", \"desc\": \"笔记 · 素材\", \"color\": \"lilac\"}, {\"name\": \"BotOffice\", \"desc\": \"让它们一起干活\", \"color\": \"red\"}]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.2,
+  "license": "MIT"
+}

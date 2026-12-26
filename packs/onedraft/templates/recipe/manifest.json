@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/recipe",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "配方",
+    "en": "Recipe"
+  },
+  "category": "process",
+  "intents": [
+    "process",
+    "structure"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流",
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "像调配方一样把几种配料按比例倒进去",
+  "speech": "好提示词的配方：角色 1 份，任务 2 份，例子 3 份。",
+  "examples": [
+    "examples/prompt.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "一条好提示词的配方",
+      "type": "text"
+    },
+    {
+      "id": "vessel",
+      "label": "容器名（可空）",
+      "default": "提示词",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "配料 JSON：[{name, amount}]，按倒入顺序，2–6 个",
+      "default": "[{\"name\": \"角色\", \"amount\": \"1 句\"}, {\"name\": \"背景信息\", \"amount\": \"3–5 句\"}, {\"name\": \"具体任务\", \"amount\": \"1 段\"}, {\"name\": \"输出格式\", \"amount\": \"1 份示例\"}, {\"name\": \"限制条件\", \"amount\": \"少许\"}]",
+      "type": "array"
+    },
+    {
+      "id": "result",
+      "label": "成品一句话（可空）",
+      "default": "照着配，Claude 一次就懂",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 9.0,
+  "license": "MIT"
+}

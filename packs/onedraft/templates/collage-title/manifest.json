@@ -1,0 +1,58 @@
+{
+  "id": "onedraft/collage-title",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "剪报字母",
+    "en": "Collage Title"
+  },
+  "category": "intro",
+  "intents": [
+    "hook",
+    "quote"
+  ],
+  "tags": [
+    "开场钩子 / 片名",
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "每个字一块不同颜色、不同字体的剪报纸片，歪着贴上（纯大字版；要圈注和便签用 ransom-title）",
+  "speech": "STYLE。",
+  "examples": [
+    "examples/chinese.json",
+    "examples/style.json"
+  ],
+  "parameters": [
+    {
+      "id": "text",
+      "label": "主标题（字母或汉字，建议 2–8 个）",
+      "default": "STYLE",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "副标题（贴在胶带纸条上，可空）",
+      "default": "OOTD",
+      "type": "text"
+    },
+    {
+      "id": "notes",
+      "label": "手写圈注 JSON：[\"…\"]（可空，最多 2 个）",
+      "default": "[\"定格动效\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.9,
+  "license": "MIT"
+}

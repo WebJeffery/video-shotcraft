@@ -1,0 +1,67 @@
+{
+  "id": "onedraft/archive-lighttable",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "放大镜核对",
+    "en": "Archive Lighttable"
+  },
+  "category": "story",
+  "intents": [
+    "evidence"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "核对原文 / 原始资料，发现流传的说法不对",
+  "speech": "网上都说这句话是乔布斯说的，我翻了原始采访，根本不是。",
+  "examples": [
+    "examples/ctx.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "网上都说，其实原文是",
+      "type": "text"
+    },
+    {
+      "id": "docs",
+      "label": "资料 JSON：[{label, text}] 2–4 份",
+      "default": "[{\"label\": \"转载文章\", \"text\": \"Claude 一次能读 10 本书\"}, {\"label\": \"二手笔记\", \"text\": \"上下文无限长\"}, {\"label\": \"官方文档\", \"text\": \"上下文约 100 万 tokens\"}]",
+      "type": "array"
+    },
+    {
+      "id": "target",
+      "label": "放大镜最后停在第几份（从 1 数）",
+      "default": "3",
+      "type": "text"
+    },
+    {
+      "id": "claim",
+      "label": "被纠正的说法",
+      "default": "无限长",
+      "type": "text"
+    },
+    {
+      "id": "truth",
+      "label": "原件上的说法",
+      "default": "100 万 tokens",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.3,
+  "license": "MIT"
+}

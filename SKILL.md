@@ -10,6 +10,10 @@ description: Create cinematic product videos from frontend projects or webpages 
 当前 focus 是 web/桌面产品宣传片，但镜头卡本身是通用动效词汇——
 也可以单独抽卡做任意视频里的单个镜头。
 
+## OneDraft 动态版式
+
+用户指定 `onedraft/<名称>`、GSAP 版式或从 StartMei 复制了动态版式指令时，先读 [版式使用说明](packs/onedraft/README.md)。用 `node scripts/catalog.mjs search 关键词` 找到 ID，按对应的 `packs/onedraft/templates/<名称>/manifest.json` 和示例准备 JSON，再用包内渲染器出片。检查文字、画幅和时间线后，可把静音 MP4 作为素材加入成片。这些 HTML 版式不走下面的 TSX 镜头卡解析步骤。
+
 ## 调用时先判断任务范围
 
 **仅处理已有视频或镜头的音效**：直接读 `references/sound-design.md` 与

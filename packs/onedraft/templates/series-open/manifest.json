@@ -1,0 +1,67 @@
+{
+  "id": "onedraft/series-open",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "系列开场",
+    "en": "Series Open"
+  },
+  "category": "intro",
+  "intents": [
+    "hook"
+  ],
+  "tags": [
+    "开场钩子 / 片名"
+  ],
+  "tone": "纸感",
+  "slot": "open",
+  "description": "系列节目的固定开场",
+  "speech": "欢迎来到 AI 工作流第 3 期。",
+  "examples": [
+    "examples/obsidian-s4.json"
+  ],
+  "parameters": [
+    {
+      "id": "series",
+      "label": "系列标签",
+      "default": "我看谁不学",
+      "type": "text"
+    },
+    {
+      "id": "title",
+      "label": "大标题",
+      "default": "Obsidian",
+      "type": "text"
+    },
+    {
+      "id": "issue",
+      "label": "期数贴纸",
+      "default": "第 4 期",
+      "type": "text"
+    },
+    {
+      "id": "tools_label",
+      "label": "工具区小标题",
+      "default": "这期用到",
+      "type": "text"
+    },
+    {
+      "id": "tools",
+      "label": "本期工具 JSON",
+      "default": "[\"双链\", \"Dataview\", \"Apex 看板\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.05,
+  "license": "MIT"
+}

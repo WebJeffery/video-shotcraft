@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/countdown",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "倒计时分屏",
+    "en": "Countdown"
+  },
+  "category": "ideas",
+  "intents": [
+    "pain",
+    "hook"
+  ],
+  "tags": [
+    "痛点 / 焦虑场景",
+    "开场钩子 / 片名"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "时间紧迫、倒计时、限时",
+  "speech": "你只有 3 秒抓住观众。",
+  "examples": [
+    "examples/launch.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "发布前最后 9 秒",
+      "type": "text"
+    },
+    {
+      "id": "panels",
+      "label": "每秒打开的一格 JSON：[\"…\"] 3–9 个",
+      "default": "[\"文案写好\", \"口播录完\", \"版式渲染\", \"字幕校对\", \"封面做好\", \"标题定稿\", \"音乐对齐\", \"导出草稿\", \"检查一遍\"]",
+      "type": "array"
+    },
+    {
+      "id": "final",
+      "label": "归零时的大字",
+      "default": "发布！",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 12.1,
+  "license": "MIT"
+}

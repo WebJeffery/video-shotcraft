@@ -1,0 +1,69 @@
+{
+  "id": "onedraft/breaking-news",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "突发新闻",
+    "en": "Breaking News"
+  },
+  "category": "story",
+  "intents": [
+    "news",
+    "hook"
+  ],
+  "tags": [
+    "新闻 / 资讯 / 发布",
+    "开场钩子 / 片名"
+  ],
+  "tone": "新闻",
+  "slot": "open",
+  "description": "爆炸性消息开场，红色突发条",
+  "speech": "刚刚，OpenAI 又发了一个新模型。",
+  "examples": [
+    "examples/model-release.json"
+  ],
+  "parameters": [
+    {
+      "id": "label",
+      "label": "角标",
+      "default": "突发",
+      "type": "text"
+    },
+    {
+      "id": "headline",
+      "label": "标题",
+      "default": "Claude 发布新模型，编程能力再创新高",
+      "type": "text"
+    },
+    {
+      "id": "points",
+      "label": "滚动条要点 JSON：[..]",
+      "default": "[\"长任务可连续工作数小时\", \"价格不变\", \"今天起全量开放\"]",
+      "type": "array"
+    },
+    {
+      "id": "source",
+      "label": "来源",
+      "default": "官方博客",
+      "type": "text"
+    },
+    {
+      "id": "time",
+      "label": "时间",
+      "default": "12月4日 10:00",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.8,
+  "license": "MIT"
+}

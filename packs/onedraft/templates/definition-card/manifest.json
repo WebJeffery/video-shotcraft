@@ -1,0 +1,73 @@
+{
+  "id": "onedraft/definition-card",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "定义",
+    "en": "Definition Card"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept"
+  ],
+  "tags": [
+    "定义 / 讲一个概念"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "给一个词下定义，最标准的概念卡",
+  "speech": "Agent，说白了就是能自己动手干活的 AI。",
+  "examples": [
+    "examples/agent.json"
+  ],
+  "parameters": [
+    {
+      "id": "term",
+      "label": "术语",
+      "default": "Agent",
+      "type": "text"
+    },
+    {
+      "id": "alias",
+      "label": "英文 / 别名（可空）",
+      "default": "智能体",
+      "type": "text"
+    },
+    {
+      "id": "definition",
+      "label": "一句话定义",
+      "default": "能自己拆解任务、调用工具、一步步把事做完的 AI",
+      "type": "text"
+    },
+    {
+      "id": "marks",
+      "label": "重点词",
+      "default": "[\"拆解任务\", \"调用工具\"]",
+      "type": "array"
+    },
+    {
+      "id": "example",
+      "label": "举个例子（可空）",
+      "default": "你说「订明天去上海的票」，它会自己查车次、比价、下单",
+      "type": "text"
+    },
+    {
+      "id": "label",
+      "label": "小标签",
+      "default": "概念",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.6,
+  "license": "MIT"
+}

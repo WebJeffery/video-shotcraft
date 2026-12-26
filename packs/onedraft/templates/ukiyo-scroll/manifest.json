@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/ukiyo-scroll",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "卷轴展开",
+    "en": "Ukiyo Scroll"
+  },
+  "category": "story",
+  "intents": [
+    "story",
+    "time"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物",
+    "时间线 / 历程"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "卷轴展开，讲一段历史或古意故事",
+  "speech": "活字印刷用了 400 年，才走到今天。",
+  "examples": [
+    "examples/years.json"
+  ],
+  "parameters": [
+    {
+      "id": "label",
+      "label": "竖排题签（4–8 字）",
+      "default": "做号三年记",
+      "type": "text"
+    },
+    {
+      "id": "lines",
+      "label": "说明 JSON：[\"…\"] 2–4 行",
+      "default": "[\"第一年：什么都试\", \"第二年：只做一件事\", \"第三年：把它做成产品\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.25,
+  "license": "MIT"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/workflow-flow",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "流程",
+    "en": "Workflow Flow"
+  },
+  "category": "process",
+  "intents": [
+    "process"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "最标准的工作流节点图",
+  "speech": "我的自动化工作流：触发、处理、输出。",
+  "examples": [
+    "examples/ai-video.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "我的 AI 写作工作流",
+      "type": "text"
+    },
+    {
+      "id": "nodes",
+      "label": "节点 JSON：[{label,sub}]，3–5 个",
+      "default": "[{\"label\":\"收集灵感\",\"sub\":\"Readwise\"},{\"label\":\"整理大纲\",\"sub\":\"Obsidian\"},{\"label\":\"AI 初稿\",\"sub\":\"Claude\"},{\"label\":\"发布\",\"sub\":\"小红书\"}]",
+      "type": "array"
+    },
+    {
+      "id": "highlight",
+      "label": "红笔圈注的节点序号（从 1 开始，0 = 不圈）",
+      "default": "3",
+      "type": "number"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper 纸面 / green 绿幕 / white 白底",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.2,
+  "license": "MIT"
+}

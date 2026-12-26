@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/one-line",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "一笔画",
+    "en": "One Line"
+  },
+  "category": "process",
+  "intents": [
+    "process"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "一根线串起所有节点，强调一气呵成",
+  "speech": "从选题到发布，一条线走到底。",
+  "examples": [
+    "examples/path.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "从小白到做出第一个 Bot",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "节点 JSON：[\"…\"] 3–7 个，按顺序",
+      "default": "[\"第一次和 AI 聊天\", \"学会写提示词\", \"让它写代码\", \"存成 Skill\", \"做出自己的 Bot\"]",
+      "type": "array"
+    },
+    {
+      "id": "final",
+      "label": "线尾写下的一句（可空）",
+      "default": "接下来，轮到你",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.8,
+  "license": "MIT"
+}

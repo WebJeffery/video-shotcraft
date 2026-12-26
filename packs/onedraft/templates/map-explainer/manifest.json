@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/map-explainer",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "层层放大",
+    "en": "Map Explainer"
+  },
+  "category": "data",
+  "intents": [
+    "number",
+    "structure"
+  ],
+  "tags": [
+    "一个关键数字",
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "从全局一层层放大到一个点，最后给数字",
+  "speech": "全国 1000 万博主，知识区 50 万，做 AI 的只有 2 万。",
+  "examples": [
+    "examples/zoom.json"
+  ],
+  "parameters": [
+    {
+      "id": "levels",
+      "label": "层级 JSON：从大到小 [\"…\"] 2–5 层",
+      "default": "[\"整个互联网\", \"短视频平台\", \"知识类博主\", \"AI 赛道\", \"你\"]",
+      "type": "array"
+    },
+    {
+      "id": "callout",
+      "label": "最后的关键数字 JSON：{label, value}",
+      "default": "{\"label\": \"每天新增的 AI 视频\", \"value\": \"3 万条\"}",
+      "type": "object"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 9.3,
+  "license": "MIT"
+}

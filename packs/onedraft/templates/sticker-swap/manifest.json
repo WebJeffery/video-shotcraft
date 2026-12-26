@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/sticker-swap",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "贴纸换主",
+    "en": "Sticker Swap"
+  },
+  "category": "compare",
+  "intents": [
+    "compare",
+    "fun"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化",
+    "节奏点 / 调侃 / 情绪起伏"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "同一个东西被一次次换标签，本质没变（调侃）",
+  "speech": "它从「效率工具」变成「AI 助手」又变成「Agent」，其实还是那个东西。",
+  "examples": [
+    "examples/agent.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "同一个功能，被叫过多少名字",
+      "type": "text"
+    },
+    {
+      "id": "place",
+      "label": "那块东西 / 地方",
+      "default": "自动回复",
+      "type": "text"
+    },
+    {
+      "id": "owners",
+      "label": "依次贴上的标签 JSON：[{year, name}] 2–5 个",
+      "default": "[{\"year\": \"2015\", \"name\": \"关键词回复\"}, {\"year\": \"2020\", \"name\": \"智能客服\"}, {\"year\": \"2023\", \"name\": \"AI 助手\"}, {\"year\": \"2026\", \"name\": \"Agent\"}]",
+      "type": "array"
+    },
+    {
+      "id": "note",
+      "label": "最后一句（可空）",
+      "default": "名字一直在换，它干的活没变",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.8,
+  "license": "MIT"
+}

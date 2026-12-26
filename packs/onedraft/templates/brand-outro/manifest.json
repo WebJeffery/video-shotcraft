@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/brand-outro",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "品牌片尾",
+    "en": "Brand Outro"
+  },
+  "category": "outro",
+  "intents": [
+    "cta"
+  ],
+  "tags": [
+    "引导关注 / 导流 / 下期"
+  ],
+  "tone": "高级",
+  "slot": "end",
+  "description": "片尾最后一句（固定用）",
+  "speech": "—",
+  "examples": [
+    "examples/brand.json"
+  ],
+  "parameters": [
+    {
+      "id": "brand",
+      "label": "品牌名",
+      "default": "你的账号名",
+      "type": "text"
+    },
+    {
+      "id": "tag",
+      "label": "黄色胶囊副标题",
+      "default": "AI 工作流 · 第二大脑",
+      "type": "text"
+    },
+    {
+      "id": "slogan",
+      "label": "一句话",
+      "default": "带你把 AI 用进每天的工作和学习",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：dark / paper",
+      "default": "dark",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 3.0,
+  "license": "MIT"
+}

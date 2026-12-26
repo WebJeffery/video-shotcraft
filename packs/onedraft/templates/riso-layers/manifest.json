@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/riso-layers",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "三版套印",
+    "en": "Riso Layers"
+  },
+  "category": "process",
+  "intents": [
+    "structure"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "几层叠加才得到完整画面（几个要素缺一不可）",
+  "speech": "内容、包装、发布时机，三层叠在一起才有爆款。",
+  "examples": [
+    "examples/video.json"
+  ],
+  "parameters": [
+    {
+      "id": "layers",
+      "label": "三版分别代表 JSON：[\"…\"] 3 个",
+      "default": "[\"想法\", \"文案\", \"画面\"]",
+      "type": "array"
+    },
+    {
+      "id": "result",
+      "label": "套印出来的大字",
+      "default": "一条好视频",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.0,
+  "license": "MIT"
+}

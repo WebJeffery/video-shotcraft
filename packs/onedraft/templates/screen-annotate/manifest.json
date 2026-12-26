@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/screen-annotate",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "录屏圈注",
+    "en": "Screen Annotate"
+  },
+  "category": "demo",
+  "intents": [
+    "over"
+  ],
+  "tags": [
+    "叠在录屏 / 实拍上"
+  ],
+  "tone": "纸感",
+  "slot": "over",
+  "description": "录屏上画圈、箭头标注（写在 screen 句的 annotate 里）",
+  "speech": "注意看左上角这个按钮。",
+  "examples": [
+    "examples/preview.json",
+    "examples/apex-db-rec5.json",
+    "examples/apex-db-rec5.say.json"
+  ],
+  "parameters": [
+    {
+      "id": "annotations",
+      "label": "标注 JSON 数组，见 meta.yaml",
+      "default": "[]",
+      "type": "array"
+    },
+    {
+      "id": "preset",
+      "label": "圈注样式预设：redpen / marker / sticky / tape / badge / scribble / bracket / spotlight",
+      "default": "redpen",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：white 白底（正片叠底）/ green 绿幕 / paper 纸面",
+      "default": "white",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.0,
+  "license": "MIT"
+}

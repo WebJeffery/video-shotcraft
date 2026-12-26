@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/origami-fold",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "折纸成形",
+    "en": "Origami Fold"
+  },
+  "category": "process",
+  "intents": [
+    "process"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "一步步折出来，最后展开成结论",
+  "speech": "一张白纸折三下，就是一个完整的视频结构。",
+  "examples": [
+    "examples/plan.json"
+  ],
+  "parameters": [
+    {
+      "id": "steps",
+      "label": "每一折的说明 JSON：[\"…\"] 2–4 步",
+      "default": "[\"对折：先定目标\", \"再折：拆成步骤\", \"压平：每步可执行\"]",
+      "type": "array"
+    },
+    {
+      "id": "result",
+      "label": "折好后的卡片字",
+      "default": "一份能落地的计划",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.3,
+  "license": "MIT"
+}

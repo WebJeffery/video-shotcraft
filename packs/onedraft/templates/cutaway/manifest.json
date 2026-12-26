@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/cutaway",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "剖开看内部",
+    "en": "Cutaway"
+  },
+  "category": "process",
+  "intents": [
+    "structure"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "把一个东西剖开，看里面有哪些零件",
+  "speech": "一条好视频剖开来看，其实就四个零件。",
+  "examples": [
+    "examples/prompt.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一个好提示词，里面是什么",
+      "type": "text"
+    },
+    {
+      "id": "object",
+      "label": "外壳上的名字",
+      "default": "一条提示词",
+      "type": "text"
+    },
+    {
+      "id": "parts",
+      "label": "里面的零件 JSON：[{label, desc?}] 2–6 个",
+      "default": "[{\"label\": \"角色\", \"desc\": \"你是谁\"}, {\"label\": \"目标\", \"desc\": \"要做成什么\"}, {\"label\": \"素材\", \"desc\": \"给它什么\"}, {\"label\": \"约束\", \"desc\": \"不能怎样\"}, {\"label\": \"格式\", \"desc\": \"长什么样\"}]",
+      "type": "array"
+    },
+    {
+      "id": "hl",
+      "label": "要强调的零件（填 label，可空）",
+      "default": "素材",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.0,
+  "license": "MIT"
+}

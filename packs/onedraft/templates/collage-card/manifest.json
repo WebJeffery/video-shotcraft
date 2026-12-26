@@ -1,0 +1,72 @@
+{
+  "id": "onedraft/collage-card",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "拼贴字幕卡",
+    "en": "Collage Card"
+  },
+  "category": "demo",
+  "intents": [
+    "over",
+    "hook",
+    "quote"
+  ],
+  "tags": [
+    "叠在录屏 / 实拍上",
+    "开场钩子 / 片名",
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "趣味",
+  "slot": "over",
+  "description": "叠在口播 / 录屏上的米白纸片字幕卡（bg 用 green）：钩子、关键结论、本段要点，重点词用【】标红",
+  "speech": "现在看到的口播和动效包装，全部都是 AI 做的。",
+  "examples": [
+    "examples/ai.json",
+    "examples/two.json"
+  ],
+  "parameters": [
+    {
+      "id": "kicker",
+      "label": "左上小标签（英文 / 编号，可空）",
+      "default": "AI · EDITORIAL CUT",
+      "type": "text"
+    },
+    {
+      "id": "headline",
+      "label": "大字（用【】把重点词标红）",
+      "default": "全由【AI】完成",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "下面一行小字（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "sticker",
+      "label": "角上的贴纸 emoji（可空）",
+      "default": "✨",
+      "type": "text"
+    },
+    {
+      "id": "pos",
+      "label": "位置：top（上方）/ mid（中间）/ low（下方）",
+      "default": "top",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：green（叠在口播上，默认）/ paper / white",
+      "default": "green",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 3.6,
+  "license": "MIT"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/shadow-play",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "皮影戏幕",
+    "en": "Shadow Play"
+  },
+  "category": "story",
+  "intents": [
+    "story"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "像皮影戏一样讲一段寓言 / 小故事",
+  "speech": "从前有个博主，每天都在等灵感。",
+  "examples": [
+    "examples/story.json"
+  ],
+  "parameters": [
+    {
+      "id": "scenes",
+      "label": "每一幕的台词 JSON：[\"…\"] 2–4 幕",
+      "default": "[\"从前，有个博主天天熬夜剪片\", \"后来，他做了一个工作台\", \"现在，他每天十点就睡了\"]",
+      "type": "array"
+    },
+    {
+      "id": "title",
+      "label": "幕布上方的戏名（可空）",
+      "default": "《剪片记》",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 9.0,
+  "license": "MIT"
+}

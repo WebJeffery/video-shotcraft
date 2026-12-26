@@ -1,0 +1,97 @@
+{
+  "id": "onedraft/bo-badge",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·员工工牌",
+    "en": "Bo Badge"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept"
+  ],
+  "tags": [
+    "定义 / 讲一个概念"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "介绍一个 Bot / 员工 / 角色：BotOffice 工牌落下来（部门、职责、工号、工时、等级）",
+  "speech": "这位是我的选题编辑，每天早上交 3 个选题。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "左侧标题（可用 \\n 换行）",
+      "default": "新同事\\n报到",
+      "type": "text"
+    },
+    {
+      "id": "desc",
+      "label": "左侧说明（可空）",
+      "default": "每个 Bot 一张工牌：部门、职责、工时，一眼看清",
+      "type": "text"
+    },
+    {
+      "id": "dept",
+      "label": "部门代号（2 字母）",
+      "default": "CR",
+      "type": "text"
+    },
+    {
+      "id": "name",
+      "label": "员工名",
+      "default": "选题编辑",
+      "type": "text"
+    },
+    {
+      "id": "duty",
+      "label": "一句话职责",
+      "default": "每天早上交 3 个选题",
+      "type": "text"
+    },
+    {
+      "id": "id",
+      "label": "工号",
+      "default": "CR-07",
+      "type": "text"
+    },
+    {
+      "id": "hours",
+      "label": "工时",
+      "default": "9:00–18:00",
+      "type": "text"
+    },
+    {
+      "id": "level",
+      "label": "等级",
+      "default": "Lv.3",
+      "type": "text"
+    },
+    {
+      "id": "avatar",
+      "label": "头像里的字（1–2 个）",
+      "default": ">_",
+      "type": "text"
+    },
+    {
+      "id": "button",
+      "label": "底部按钮（可空）",
+      "default": "招聘 · 1 金币",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.1,
+  "license": "MIT"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/prompt-form",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "提示词表单",
+    "en": "Prompt Form"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept"
+  ],
+  "tags": [
+    "定义 / 讲一个概念"
+  ],
+  "tone": "清爽",
+  "slot": "full",
+  "description": "一张表单（背景 / 要求 / 限制…）逐行高亮打字、弹出小标签，最后盖章「一次就能用」；讲提示词框架、模板怎么填",
+  "speech": "按这三段式来写：背景、要求、限制。",
+  "examples": [
+    "examples/green.json",
+    "examples/lme-reading.json",
+    "examples/year-report.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "表单标题",
+      "default": "提示词 · 年终总结",
+      "type": "text"
+    },
+    {
+      "id": "rows",
+      "label": "行 JSON：[{label, text, tag?}]（2–5 行）",
+      "default": "[{\"label\": \"背景\", \"text\": \"我是电商运营，这份年终总结要交给老板，老板最关心利润。\", \"tag\": \"告诉它你是谁\"}, {\"label\": \"要求\", \"text\": \"先写结论，再分成绩、问题、明年计划三块。\", \"tag\": \"要什么结果\"}, {\"label\": \"限制\", \"text\": \"一页以内，数据只用我给的，必须出现图表。\", \"tag\": \"规矩\"}]",
+      "type": "array"
+    },
+    {
+      "id": "result",
+      "label": "全部填完后弹出的结果章（可空）",
+      "default": "一次就能用",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "全部出完后停几秒",
+      "default": "2.0",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper（默认）/ green（叠在画面上）/ white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.04,
+  "license": "MIT"
+}

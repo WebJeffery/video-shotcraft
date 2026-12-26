@@ -1,0 +1,69 @@
+{
+  "id": "onedraft/bo-window",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·窗口卡群聊",
+    "en": "Bo Window"
+  },
+  "category": "demo",
+  "intents": [
+    "demo",
+    "concept"
+  ],
+  "tags": [
+    "演示操作（没有录屏时）",
+    "定义 / 讲一个概念"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "讲多个 Agent / 同事在一个群里接力：窗口卡里左边成员、右边消息逐条出现，最后按下发送",
+  "speech": "我把需求丢进群里，三家 Agent 自己分工。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "tag",
+      "label": "左上章节标签（可空）",
+      "default": "设置 → 群聊",
+      "type": "text"
+    },
+    {
+      "id": "window",
+      "label": "窗口标题",
+      "default": "BotOffice · 群聊",
+      "type": "text"
+    },
+    {
+      "id": "members",
+      "label": "成员 JSON：[{name, role, color?}]（2–5 个）",
+      "default": "[{\"name\": \"Claude\", \"role\": \"策划\", \"color\": \"pink\"}, {\"name\": \"Codex\", \"role\": \"写码\", \"color\": \"mint\"}, {\"name\": \"Grok\", \"role\": \"复查\", \"color\": \"sky\"}, {\"name\": \"小黑\", \"role\": \"剪辑\", \"color\": \"yellow\"}]",
+      "type": "text"
+    },
+    {
+      "id": "messages",
+      "label": "消息 JSON：[{name, text, color?}]（1–4 条）",
+      "default": "[{\"name\": \"Claude\", \"text\": \"先拆成三步：界面、接口、测试。\", \"color\": \"pink\"}, {\"name\": \"Codex\", \"text\": \"界面写好了，接口跑通。\", \"color\": \"mint\"}, {\"name\": \"Grok\", \"text\": \"复查：第 12 行按钮太挤，其余没问题。\", \"color\": \"sky\"}]",
+      "type": "text"
+    },
+    {
+      "id": "button",
+      "label": "右下角按钮（可空）",
+      "default": "发给群 →",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.33,
+  "license": "MIT"
+}

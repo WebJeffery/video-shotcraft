@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/instruction-manual",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "说明书步骤",
+    "en": "Instruction Manual"
+  },
+  "category": "process",
+  "intents": [
+    "process"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "像说明书一样的编号步骤，最后一步说明书里没有（反转）",
+  "speech": "按教程一步步做都没问题，最后一步，教程里没写。",
+  "examples": [
+    "examples/bot.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "装好你的第一个 Bot",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "步骤 JSON：[{text, icon?}] 3–9 步",
+      "default": "[{\"text\": \"注册账号\", \"icon\": \"👤\"}, {\"text\": \"新建 Bot\", \"icon\": \"➕\"}, {\"text\": \"写一句话的任务\", \"icon\": \"✏️\"}, {\"text\": \"接上 Skill\", \"icon\": \"🧩\"}, {\"text\": \"设定时间\", \"icon\": \"⏰\"}, {\"text\": \"点运行\", \"icon\": \"▶️\"}]",
+      "type": "array"
+    },
+    {
+      "id": "last",
+      "label": "最后一格（说明书里没有的那步，可空）",
+      "default": "去睡觉",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.75,
+  "license": "MIT"
+}

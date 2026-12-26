@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/boil-list",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "抖动手绘清单",
+    "en": "Boil List"
+  },
+  "category": "compare",
+  "intents": [
+    "list"
+  ],
+  "tags": [
+    "列清单 / 盘点几个"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "轻松口吻的清单，线条一直轻轻抖，像手绘动画",
+  "speech": "我每天必开的三个工具：Obsidian、剪映、Claude。",
+  "examples": [
+    "examples/time.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "做视频最耗时间的 4 件事",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "条目 JSON：[\"…\"] 2–6 条",
+      "default": "[\"想选题\", \"改文案\", \"找素材\", \"对字幕\"]",
+      "type": "array"
+    },
+    {
+      "id": "hl",
+      "label": "要圈出来的条目（从 1 数，可空）",
+      "default": "4",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.0,
+  "license": "MIT"
+}

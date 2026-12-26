@@ -1,0 +1,67 @@
+{
+  "id": "onedraft/briefing-board",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "方案逐项过检",
+    "en": "Briefing Board"
+  },
+  "category": "compare",
+  "intents": [
+    "options"
+  ],
+  "tags": [
+    "多方案比较 / 选型 / 优先级"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "几个方案逐项打勾打叉，最后拍板选一个",
+  "speech": "三个剪辑方案我逐项比了一遍，最后选了剪映草稿。",
+  "examples": [
+    "examples/edit.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "三种剪辑方案，哪个能落地",
+      "type": "text"
+    },
+    {
+      "id": "options",
+      "label": "方案 JSON：[\"…\"] 2–4 个",
+      "default": "[\"全手动\", \"外包\", \"工作台\"]",
+      "type": "array"
+    },
+    {
+      "id": "criteria",
+      "label": "检查项 JSON：[{name, results: [true/false…]}]，results 和方案一一对应",
+      "default": "[{\"name\": \"一天能出几条\", \"results\": [false, true, true]}, {\"name\": \"成本可控\", \"results\": [true, false, true]}, {\"name\": \"风格统一\", \"results\": [false, false, true]}]",
+      "type": "array"
+    },
+    {
+      "id": "winner",
+      "label": "胜出的方案（从 1 数）",
+      "default": "3",
+      "type": "text"
+    },
+    {
+      "id": "stamp",
+      "label": "印章字",
+      "default": "就它了",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.43,
+  "license": "MIT"
+}

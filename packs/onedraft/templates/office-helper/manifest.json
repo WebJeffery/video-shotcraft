@@ -1,0 +1,65 @@
+{
+  "id": "onedraft/office-helper",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "办公小助手",
+    "en": "Office Helper"
+  },
+  "category": "story",
+  "intents": [
+    "fun",
+    "demo",
+    "pain"
+  ],
+  "tags": [
+    "节奏点 / 调侃 / 情绪起伏",
+    "演示操作（没有录屏时）",
+    "痛点 / 焦虑场景"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "调侃「AI 助手主动来帮忙」的场景",
+  "speech": "你刚打开文档，AI 就跳出来问：要我帮你写吗？",
+  "examples": [
+    "examples/write.json"
+  ],
+  "parameters": [
+    {
+      "id": "window",
+      "label": "窗口标题",
+      "default": "文案.docx",
+      "type": "text"
+    },
+    {
+      "id": "ask",
+      "label": "小助手的问题",
+      "default": "看起来你在写口播稿，需要帮忙吗？",
+      "type": "text"
+    },
+    {
+      "id": "options",
+      "label": "选项按钮 JSON：[\"…\"] 2–3 个",
+      "default": "[\"帮我写开头\", \"帮我改短\", \"不用了\"]",
+      "type": "array"
+    },
+    {
+      "id": "pick",
+      "label": "最后被点中的选项（从 1 数）",
+      "default": "1",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 9.0,
+  "license": "MIT"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "onedraft/tool-card",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "工具卡",
+    "en": "Tool Card"
+  },
+  "category": "compare",
+  "intents": [
+    "list"
+  ],
+  "tags": [
+    "列清单 / 盘点几个"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "介绍一个工具：名字、用途、价格",
+  "speech": "第一个工具：Claude，写长文最稳。",
+  "examples": [
+    "examples/obsidian.json"
+  ],
+  "parameters": [
+    {
+      "id": "name",
+      "label": "工具名",
+      "default": "Obsidian",
+      "type": "text"
+    },
+    {
+      "id": "icon",
+      "label": "图标文字（1–2 字，可空则取名字首字母）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "tagline",
+      "label": "一句话介绍",
+      "default": "本地优先的 Markdown 笔记，搭第二大脑的首选",
+      "type": "text"
+    },
+    {
+      "id": "tags",
+      "label": "标签 JSON",
+      "default": "[\"免费\", \"本地存储\", \"插件生态\"]",
+      "type": "array"
+    },
+    {
+      "id": "features",
+      "label": "亮点 JSON，2–4 条",
+      "default": "[\"双向链接，笔记自动成网\", \"上千个社区插件\", \"数据全在自己电脑里\"]",
+      "type": "array"
+    },
+    {
+      "id": "footer",
+      "label": "底部（价格 / 网址，可空）",
+      "default": "obsidian.md",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.95,
+  "license": "MIT"
+}

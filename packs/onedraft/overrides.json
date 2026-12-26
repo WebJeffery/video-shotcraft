@@ -1,0 +1,5 @@
+{
+  "onedraft/map-explainer": {"posterAt":0.89},
+  "onedraft/ab-split": {"description":"两边同步展示使用前后。默认渲染保留绿幕，可给 left.src、right.src 提供 data URL 截图。"},
+  "onedraft/vertical-frame": {"description":"9:16 竖版包装，预留横向录屏窗口，适合教程与产品演示。"}
+}

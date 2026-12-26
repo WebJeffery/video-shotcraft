@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/bo-compare",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·前后对比",
+    "en": "Bo Compare"
+  },
+  "category": "compare",
+  "intents": [
+    "compare",
+    "number"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化",
+    "一个关键数字"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "用之前 / 用之后、旧方法 / 新方法的数字对比：两张卡 + VS + 进度条",
+  "speech": "以前写一条文案要 6 小时，现在 1 小时。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "用之前 vs 用之后",
+      "type": "text"
+    },
+    {
+      "id": "left",
+      "label": "左卡标签",
+      "default": "之前",
+      "type": "text"
+    },
+    {
+      "id": "right",
+      "label": "右卡标签",
+      "default": "之后",
+      "type": "text"
+    },
+    {
+      "id": "rows",
+      "label": "对比行 JSON：[{label, a, b, pa, pb}]，a/b 显示的值，pa/pb 条长 0–100（2–4 行）",
+      "default": "[{\"label\": \"写一条文案\", \"a\": \"6h\", \"b\": \"1h\", \"pa\": 75, \"pb\": 12}, {\"label\": \"剪一条视频\", \"a\": \"8h\", \"b\": \"2h\", \"pa\": 100, \"pb\": 25}, {\"label\": \"每周更新\", \"a\": \"1 条\", \"b\": \"4 条\", \"pa\": 15, \"pb\": 60}]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.22,
+  "license": "MIT"
+}

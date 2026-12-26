@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/assembly-line",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "流水线加工",
+    "en": "Assembly Line"
+  },
+  "category": "process",
+  "intents": [
+    "process"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "一个东西经过几道工序被加工成成品（原稿→成片）",
+  "speech": "一段口播进去，切口误、配字幕、加画面，出来就是成片。",
+  "examples": [
+    "examples/video.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一段口播是怎么变成视频的",
+      "type": "text"
+    },
+    {
+      "id": "input",
+      "label": "最开始的东西",
+      "default": "🎙 一段口播",
+      "type": "text"
+    },
+    {
+      "id": "stations",
+      "label": "工位 JSON：[{name, output}] 2–5 站",
+      "default": "[{\"name\": \"转写\", \"output\": \"📝 逐字稿\"}, {\"name\": \"粗剪\", \"output\": \"✂️ 去掉口误\"}, {\"name\": \"加版式\", \"output\": \"🎞 有画面\"}, {\"name\": \"推到剪映\", \"output\": \"✅ 草稿\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.9,
+  "license": "MIT"
+}

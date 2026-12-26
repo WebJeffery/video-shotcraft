@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/living-screencast",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "小人演示操作",
+    "en": "Living Screencast"
+  },
+  "category": "demo",
+  "intents": [
+    "demo"
+  ],
+  "tags": [
+    "演示操作（没有录屏时）"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "小人在界面里走来走去点按钮，代替枯燥录屏",
+  "speech": "你只要点这里，再点这里，就好了。",
+  "examples": [
+    "examples/plan.json"
+  ],
+  "parameters": [
+    {
+      "id": "window",
+      "label": "窗口标题",
+      "default": "Claude",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "操作 JSON：[{button, result}] 2–5 步，小人依次去点",
+      "default": "[{\"button\": \"打开 Plan 模式\", \"result\": \"先列计划，不急着动手\"}, {\"button\": \"确认计划\", \"result\": \"按步骤执行\"}, {\"button\": \"让它自检\", \"result\": \"发现一处 bug 并修好\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.8,
+  "license": "MIT"
+}

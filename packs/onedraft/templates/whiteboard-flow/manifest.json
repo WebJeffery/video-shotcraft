@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/whiteboard-flow",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "白板讲流程",
+    "en": "Whiteboard Flow"
+  },
+  "category": "process",
+  "intents": [
+    "process"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "白板上边讲边画流程",
+  "speech": "整个流程我画一下：写稿、录音、剪辑。",
+  "examples": [
+    "examples/flow.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "从灵感到发布",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "步骤 JSON：[\"…\"] 2–5 步",
+      "default": "[\"记下灵感\", \"写成文案\", \"录口播\", \"一键出草稿\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 11.23,
+  "license": "MIT"
+}

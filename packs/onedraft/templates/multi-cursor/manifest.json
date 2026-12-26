@@ -1,0 +1,71 @@
+{
+  "id": "onedraft/multi-cursor",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "多光标协作",
+    "en": "Multi Cursor"
+  },
+  "category": "process",
+  "intents": [
+    "process",
+    "hook"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流",
+    "开场钩子 / 片名"
+  ],
+  "tone": "科技",
+  "slot": "full",
+  "description": "几个带名字和状态的彩色光标，主光标逐句打字、旧句变灰上推、关键词选中高亮；讲多个 Agent 协作 / AI 正在写，也可当无口播片头",
+  "speech": "需求只说一次，Claude 写代码、Codex 跑测试。",
+  "examples": [
+    "examples/botoffice.json",
+    "examples/green.json",
+    "examples/sfx-skill.json"
+  ],
+  "parameters": [
+    {
+      "id": "lines",
+      "label": "句子 JSON：[\"…\"]（逐句打出，画面上最多留 3 句）",
+      "default": "[\"所以我做了一个\", \"音效 skill。\", \"你肯定猜到\", \"这个视频的音效\", \"就是 AI 配的\"]",
+      "type": "array"
+    },
+    {
+      "id": "marks",
+      "label": "要选中高亮的词 JSON：[\"…\"]（可空）",
+      "default": "[\"音效 skill\", \"AI 配的\"]",
+      "type": "array"
+    },
+    {
+      "id": "cursors",
+      "label": "光标 JSON：[{name, color?}]（1–5 个；第一个负责打字）",
+      "default": "[{\"name\": \"Claude\"}, {\"name\": \"Codex\"}, {\"name\": \"Grok\"}]",
+      "type": "array"
+    },
+    {
+      "id": "status",
+      "label": "主光标的状态词 JSON，按句轮流",
+      "default": "[\"准备中\", \"打字中\", \"思考中\", \"划重点\", \"输出中\"]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "全部出完后停几秒",
+      "default": "1.5",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：dark（默认，黑底）/ green（叠在画面上）/ paper / white",
+      "default": "dark",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.25,
+  "license": "MIT"
+}

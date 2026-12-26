@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/camera-journey",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "一镜到底",
+    "en": "Camera Journey"
+  },
+  "category": "outro",
+  "intents": [
+    "turn",
+    "process"
+  ],
+  "tags": [
+    "转场 / 章节切换",
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "几张画面卡摆在大画布上，镜头沿红线一路推过去，一镜到底串起一整段",
+  "speech": "从选题、写稿、录制到剪辑，这一路我都交给了 AI。",
+  "examples": [
+    "examples/ai-edit.json"
+  ],
+  "parameters": [
+    {
+      "id": "scenes",
+      "label": "画面 JSON：[{kind: title|text|wave|steps|cards, text, sub?, items?}]",
+      "default": "[{\"kind\": \"title\", \"text\": \"AI 剪辑\"}, {\"kind\": \"wave\", \"text\": \"这段需要动效\"}, {\"kind\": \"cards\", \"text\": \"可以怎么动？\", \"items\": [\"文字弹入\", \"镜头推近\", \"图形生长\"]}, {\"kind\": \"steps\", \"text\": \"交给 AI 设计\", \"items\": [\"文案\", \"分镜\", \"动画\"]}]",
+      "type": "array"
+    },
+    {
+      "id": "hold",
+      "label": "每个画面停几秒",
+      "default": "1.8",
+      "type": "text"
+    },
+    {
+      "id": "thread",
+      "label": "红线串联：on / off",
+      "default": "on",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 12.0,
+  "license": "MIT"
+}

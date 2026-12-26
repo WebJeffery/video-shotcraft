@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/museum-exhibit",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "展品陈列",
+    "en": "Museum Exhibit"
+  },
+  "category": "compare",
+  "intents": [
+    "list"
+  ],
+  "tags": [
+    "列清单 / 盘点几个"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "把几个作品 / 工具当展品陈列，有收藏感",
+  "speech": "这三个工具，是我用了三年留下来的镇馆之宝。",
+  "examples": [
+    "examples/note-tools.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "我用过的 3 代笔记工具",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "展品 JSON：[{icon, name, year?, note?}]，2–4 件",
+      "default": "[{\"icon\": \"📓\", \"name\": \"纸质笔记本\", \"year\": \"2015\", \"note\": \"写完就找不到\"}, {\"icon\": \"🟩\", \"name\": \"Evernote\", \"year\": \"2018\", \"note\": \"越用越乱\"}, {\"icon\": \"💎\", \"name\": \"Obsidian\", \"year\": \"2022\", \"note\": \"双链 + 本地\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.5,
+  "license": "MIT"
+}

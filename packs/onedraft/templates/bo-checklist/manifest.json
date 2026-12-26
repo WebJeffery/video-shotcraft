@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/bo-checklist",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·清单打勾",
+    "en": "Bo Checklist"
+  },
+  "category": "compare",
+  "intents": [
+    "list",
+    "process"
+  ],
+  "tags": [
+    "列清单 / 盘点几个",
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "清爽",
+  "slot": "body",
+  "description": "清单 / 检查项逐条打勾，最后盖一个「全部搞定」圆章（3–6 条）",
+  "speech": "上线前检查这 5 件事。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "上线前 5 件事",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "清单 JSON：字符串数组（3–6 条）",
+      "default": "[\"封面大字不超过 12 个\", \"开头 3 秒说结果\", \"字幕全部校对\", \"置顶评论写好\", \"发布时间定在晚 8 点\"]",
+      "type": "text"
+    },
+    {
+      "id": "stamp",
+      "label": "最后的圆章（可空，可用 \\n 换行）",
+      "default": "全部\\n搞定",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.3,
+  "license": "MIT"
+}

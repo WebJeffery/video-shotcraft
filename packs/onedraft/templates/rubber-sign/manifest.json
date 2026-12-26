@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/rubber-sign",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "弹跳小人举牌",
+    "en": "Rubber Sign"
+  },
+  "category": "story",
+  "intents": [
+    "fun",
+    "cta"
+  ],
+  "tags": [
+    "节奏点 / 调侃 / 情绪起伏",
+    "引导关注 / 导流 / 下期"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "小人蹦出来举牌说一句话，俏皮提醒",
+  "speech": "注意！这一步千万别跳过。",
+  "examples": [
+    "examples/stop.json"
+  ],
+  "parameters": [
+    {
+      "id": "sign",
+      "label": "牌子上的字",
+      "default": "别再手动剪了！",
+      "type": "text"
+    },
+    {
+      "id": "say",
+      "label": "气泡里的话（可空）",
+      "default": "听我的～",
+      "type": "text"
+    },
+    {
+      "id": "body",
+      "label": "小人的样子：cup（咖啡杯）/ blob（团子）",
+      "default": "cup",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.6,
+  "license": "MIT"
+}

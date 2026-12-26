@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/iso-journey",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "等距旅程",
+    "en": "Iso Journey"
+  },
+  "category": "process",
+  "intents": [
+    "process",
+    "growth"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流",
+    "成长 / 升级 / 进度 / 坚持"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "一段旅程的几站，小东西一路走过去",
+  "speech": "一个选题从想法到发布，要经过这五站。",
+  "examples": [
+    "examples/topic.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一个选题的旅程",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "站点 JSON：[{icon, label}] 3–7 站",
+      "default": "[{\"icon\": \"💡\", \"label\": \"冒出想法\"}, {\"icon\": \"🔍\", \"label\": \"找对标\"}, {\"icon\": \"✍️\", \"label\": \"写稿\"}, {\"icon\": \"🎙\", \"label\": \"录口播\"}, {\"icon\": \"🎬\", \"label\": \"剪辑\"}, {\"icon\": \"🚀\", \"label\": \"发布\"}]",
+      "type": "array"
+    },
+    {
+      "id": "token",
+      "label": "走在路上的东西（emoji）",
+      "default": "📦",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.6,
+  "license": "MIT"
+}

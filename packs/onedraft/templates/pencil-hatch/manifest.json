@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/pencil-hatch",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "彩铅排线",
+    "en": "Pencil Hatch"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept",
+    "structure"
+  ],
+  "tags": [
+    "定义 / 讲一个概念",
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "科普插画感，先勾轮廓再涂色标注",
+  "speech": "大脑处理信息，大概分三个区域。",
+  "examples": [
+    "examples/time.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一条视频的时间都花在哪",
+      "type": "text"
+    },
+    {
+      "id": "parts",
+      "label": "色块 JSON：[{label, value: 占比 0–1}] 2–5 块",
+      "default": "[{\"label\": \"写稿\", \"value\": 0.35}, {\"label\": \"录制\", \"value\": 0.15}, {\"label\": \"剪辑\", \"value\": 0.4}, {\"label\": \"发布\", \"value\": 0.1}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.1,
+  "license": "MIT"
+}

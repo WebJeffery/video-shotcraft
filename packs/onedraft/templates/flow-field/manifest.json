@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/flow-field",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "流线汇聚",
+    "en": "Flow Field"
+  },
+  "category": "process",
+  "intents": [
+    "cause",
+    "trend"
+  ],
+  "tags": [
+    "原因分析 / 推导 / 拆问题",
+    "数据趋势 / 占比 / 排名 / 规模"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "很多分散的东西最后汇成一股（注意力、流量、资金）",
+  "speech": "所有的流量，最后都流向了同一个地方。",
+  "examples": [
+    "examples/traffic.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "流量都流去哪了",
+      "type": "text"
+    },
+    {
+      "id": "from",
+      "label": "起点说明",
+      "default": "所有刷到的人",
+      "type": "text"
+    },
+    {
+      "id": "to",
+      "label": "终点说明",
+      "default": "你的主页",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "收成一条之后的一句（可空）",
+      "default": "只有顺着这条路，才会留下",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.6,
+  "license": "MIT"
+}

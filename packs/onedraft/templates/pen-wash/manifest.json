@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/pen-wash",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "钢笔淡彩",
+    "en": "Pen Wash"
+  },
+  "category": "story",
+  "intents": [
+    "story"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "城市、街景、场景感的回忆",
+  "speech": "那年我在杭州，每天下班后去咖啡馆写东西。",
+  "examples": [
+    "examples/studio.json"
+  ],
+  "parameters": [
+    {
+      "id": "place",
+      "label": "画面上的地名 / 主题",
+      "default": "我的工作室",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "底下一句（可空）",
+      "default": "在这里，每天做一条视频",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.0,
+  "license": "MIT"
+}

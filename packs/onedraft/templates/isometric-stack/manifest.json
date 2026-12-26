@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/isometric-stack",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "层级堆叠",
+    "en": "Isometric Stack"
+  },
+  "category": "process",
+  "intents": [
+    "structure"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "从底层到上层一层层叠起来",
+  "speech": "最底层是笔记，中间是 Skill，最上面才是成片。",
+  "examples": [
+    "examples/ai-stack.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "AI 应用的 4 层结构",
+      "type": "text"
+    },
+    {
+      "id": "layers",
+      "label": "层 JSON：[{name, sub?}]，从下往上，3–5 层",
+      "default": "[{\"name\": \"算力\", \"sub\": \"GPU / 云\"}, {\"name\": \"大模型\", \"sub\": \"Claude、GPT\"}, {\"name\": \"工具与记忆\", \"sub\": \"MCP、知识库\"}, {\"name\": \"你的工作流\", \"sub\": \"Agent 帮你干活\"}]",
+      "type": "array"
+    },
+    {
+      "id": "highlight",
+      "label": "高亮哪一层（从下往上数，0 = 不高亮）",
+      "default": "4",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.6,
+  "license": "MIT"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/silhouette-beat",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "剪影律动",
+    "en": "Silhouette Beat"
+  },
+  "category": "ideas",
+  "intents": [
+    "pain",
+    "fun"
+  ],
+  "tags": [
+    "痛点 / 焦虑场景",
+    "节奏点 / 调侃 / 情绪起伏"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "大家都在一个节奏，只有你慢半拍（焦虑 / 同辈压力）",
+  "speech": "身边的人都在日更，只有你还卡在第一条。",
+  "examples": [
+    "examples/rhythm.json"
+  ],
+  "parameters": [
+    {
+      "id": "crowd",
+      "label": "大家是谁",
+      "default": "日更的博主们",
+      "type": "text"
+    },
+    {
+      "id": "odd",
+      "label": "慢半拍的那个是谁",
+      "default": "你",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "最后一句（可空）",
+      "default": "找到自己的节奏，就跟上了",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.5,
+  "license": "MIT"
+}

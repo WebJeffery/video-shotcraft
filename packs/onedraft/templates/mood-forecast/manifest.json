@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/mood-forecast",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "天气预报",
+    "en": "Mood Forecast"
+  },
+  "category": "ideas",
+  "intents": [
+    "pain",
+    "growth"
+  ],
+  "tags": [
+    "痛点 / 焦虑场景",
+    "成长 / 升级 / 进度 / 坚持"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "用天气预报讲一周的状态 / 心情变化",
+  "speech": "周一阴，周三有暴雨，周五终于放晴。",
+  "examples": [
+    "examples/learning-mood.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "学 AI 的心情天气预报",
+      "type": "text"
+    },
+    {
+      "id": "days",
+      "label": "JSON：[{label, icon, temp, note?}]，3–5 天",
+      "default": "[{\"label\": \"第 1 周\", \"icon\": \"☀️\", \"temp\": \"28°\", \"note\": \"什么都新鲜\"}, {\"label\": \"第 2 周\", \"icon\": \"⛅\", \"temp\": \"21°\", \"note\": \"提示词不灵\"}, {\"label\": \"第 3 周\", \"icon\": \"🌧\", \"temp\": \"12°\", \"note\": \"想放弃\"}, {\"label\": \"第 4 周\", \"icon\": \"🌈\", \"temp\": \"30°\", \"note\": \"跑通第一个工作流\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.3,
+  "license": "MIT"
+}

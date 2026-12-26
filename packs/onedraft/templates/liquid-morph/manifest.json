@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/liquid-morph",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "液态变形",
+    "en": "Liquid Morph"
+  },
+  "category": "outro",
+  "intents": [
+    "turn",
+    "concept"
+  ],
+  "tags": [
+    "转场 / 章节切换",
+    "定义 / 讲一个概念"
+  ],
+  "tone": "高级",
+  "slot": "turn",
+  "description": "几个关键词之间流动变形，讲「从 A 变成 B」",
+  "speech": "想法变成文字，文字变成视频。",
+  "examples": [
+    "examples/flow.json"
+  ],
+  "parameters": [
+    {
+      "id": "words",
+      "label": "依次出现的词 JSON：[\"…\"] 2–5 个",
+      "default": "[\"想法\", \"文案\", \"画面\", \"作品\"]",
+      "type": "array"
+    },
+    {
+      "id": "hold",
+      "label": "每个词停几秒",
+      "default": "1.0",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.9,
+  "license": "MIT"
+}

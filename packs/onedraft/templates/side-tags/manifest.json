@@ -1,0 +1,68 @@
+{
+  "id": "onedraft/side-tags",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "侧边关键词",
+    "en": "Side Tags"
+  },
+  "category": "demo",
+  "intents": [
+    "over"
+  ],
+  "tags": [
+    "叠在录屏 / 实拍上"
+  ],
+  "tone": "科技",
+  "slot": "over",
+  "description": "录屏旁一列关键词胶囊随口播弹出",
+  "speech": "装插件、配密钥、跑起来，三步。",
+  "examples": [
+    "examples/chatcut-skill.json",
+    "examples/paper.json"
+  ],
+  "parameters": [
+    {
+      "id": "tags",
+      "label": "关键词 JSON：[\"词 1\", \"词 2\", …]（建议 2–5 个，每个 ≤6 字）",
+      "default": "[\"理解素材\", \"挑选片段\", \"黄金 3 秒\"]",
+      "type": "array"
+    },
+    {
+      "id": "title",
+      "label": "胶囊上方小标题（可空）",
+      "default": "官方剪辑 Skill",
+      "type": "text"
+    },
+    {
+      "id": "side",
+      "label": "放哪边：right / left",
+      "default": "right",
+      "type": "text"
+    },
+    {
+      "id": "gap",
+      "label": "两个胶囊之间隔几秒",
+      "default": "0.7",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "全部出完后停几秒",
+      "default": "2.5",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：green（叠在录屏上，默认）/ paper / white",
+      "default": "green",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.95,
+  "license": "MIT"
+}

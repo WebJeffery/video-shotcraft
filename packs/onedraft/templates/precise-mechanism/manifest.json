@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/precise-mechanism",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "齿轮联动",
+    "en": "Precise Mechanism"
+  },
+  "category": "process",
+  "intents": [
+    "structure",
+    "cause"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理",
+    "原因分析 / 推导 / 拆问题"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "几个环节像齿轮联动，一个带动一个",
+  "speech": "选题带动写稿，写稿带动剪辑，一环扣一环。",
+  "examples": [
+    "examples/auto.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一条自动化是怎么转起来的",
+      "type": "text"
+    },
+    {
+      "id": "parts",
+      "label": "齿轮 JSON：[{label, desc?}] 2–5 个，按传动顺序",
+      "default": "[{\"label\": \"触发\", \"desc\": \"每天 8 点\"}, {\"label\": \"Bot\", \"desc\": \"读邮件\"}, {\"label\": \"Skill\", \"desc\": \"写摘要\"}, {\"label\": \"推送\", \"desc\": \"发到微信\"}]",
+      "type": "array"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "卡住一个齿，后面全停",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.3,
+  "license": "MIT"
+}

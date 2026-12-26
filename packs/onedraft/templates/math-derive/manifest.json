@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/math-derive",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "公式推导",
+    "en": "Math Derive"
+  },
+  "category": "process",
+  "intents": [
+    "cause"
+  ],
+  "tags": [
+    "原因分析 / 推导 / 拆问题"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "像推公式一样算一笔账",
+  "speech": "一条视频省 2 小时，一个月 30 条，就是 60 小时。",
+  "examples": [
+    "examples/fans.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "为什么日更也没涨粉",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "推导 JSON：[[左边, 右边], …] 2–5 行，左边可空",
+      "default": "[[\"涨粉\", \"曝光 × 转化\"], [\"\", \"（发得多）×（没人想关注）\"], [\"\", \"很多 × 接近 0\"], [\"\", \"几乎为 0\"]]",
+      "type": "array"
+    },
+    {
+      "id": "hl",
+      "label": "要高亮的那一行（从 1 数，可空）",
+      "default": "2",
+      "type": "text"
+    },
+    {
+      "id": "result",
+      "label": "结论框（可空）",
+      "default": "先解决「为什么关注你」",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.4,
+  "license": "MIT"
+}

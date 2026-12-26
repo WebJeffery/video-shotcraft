@@ -1,0 +1,59 @@
+{
+  "id": "onedraft/stained-window",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "彩窗点亮",
+    "en": "Stained Window"
+  },
+  "category": "compare",
+  "intents": [
+    "list",
+    "recap",
+    "agenda"
+  ],
+  "tags": [
+    "列清单 / 盘点几个",
+    "回顾总结",
+    "预告本期内容"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "几块彩色玻璃逐块点亮，每块一个词",
+  "speech": "专注、复盘、分享，这三个习惯照亮了我这一年。",
+  "examples": [
+    "examples/work.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一个好作品的五块拼图",
+      "type": "text"
+    },
+    {
+      "id": "panes",
+      "label": "玻璃块 JSON：[\"…\"] 3–6 块",
+      "default": "[\"真实\", \"具体\", \"有用\", \"好看\", \"能复用\"]",
+      "type": "array"
+    },
+    {
+      "id": "center",
+      "label": "最顶上的圆窗（可空）",
+      "default": "作品",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.65,
+  "license": "MIT"
+}

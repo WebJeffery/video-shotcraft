@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/shape-morph",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "形变几何",
+    "en": "Shape Morph"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept",
+    "turn"
+  ],
+  "tags": [
+    "定义 / 讲一个概念",
+    "转场 / 章节切换"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "同一个东西换几种形态，每种对应一个词",
+  "speech": "同一个想法，可以是笔记、是视频、也可以是课程。",
+  "examples": [
+    "examples/idea.json"
+  ],
+  "parameters": [
+    {
+      "id": "steps",
+      "label": "每个形状对应的词 JSON：[\"…\"] 2–5 个（依次是圆、方、三角、星、六边形）",
+      "default": "[\"灵感\", \"结构\", \"重点\", \"爆点\"]",
+      "type": "array"
+    },
+    {
+      "id": "caption",
+      "label": "底部一句（可空）",
+      "default": "同一个想法，换个形状讲",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.7,
+  "license": "MIT"
+}

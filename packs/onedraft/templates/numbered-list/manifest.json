@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/numbered-list",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "编号清单",
+    "en": "Numbered List"
+  },
+  "category": "compare",
+  "intents": [
+    "list"
+  ],
+  "tags": [
+    "列清单 / 盘点几个"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "最标准的编号清单",
+  "speech": "让我效率翻倍的 5 个 AI 工具。",
+  "examples": [
+    "examples/ai-tools.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "5 个让我效率翻倍的 AI 工具",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "条目 JSON：[{text, sub?}]，3–6 条",
+      "default": "[{\"text\":\"Claude\",\"sub\":\"写作 + 编程\"},{\"text\":\"Obsidian\",\"sub\":\"第二大脑\"},{\"text\":\"MiniMax\",\"sub\":\"配音\"},{\"text\":\"剪映\",\"sub\":\"剪辑\"},{\"text\":\"Notion\",\"sub\":\"项目管理\"}]",
+      "type": "array"
+    },
+    {
+      "id": "highlight",
+      "label": "红笔圈注的条目序号（0 = 不圈）",
+      "default": "0",
+      "type": "number"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [
+    "reveal"
+  ],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.5,
+  "license": "MIT"
+}

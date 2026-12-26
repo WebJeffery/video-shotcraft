@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/timeline",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "时间线",
+    "en": "Timeline"
+  },
+  "category": "data",
+  "intents": [
+    "time"
+  ],
+  "tags": [
+    "时间线 / 历程"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "最标准的时间线",
+  "speech": "我做博主这三年，经历了这四个阶段。",
+  "examples": [
+    "examples/ai-coding.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "AI 编程工具这一年",
+      "type": "text"
+    },
+    {
+      "id": "events",
+      "label": "事件 JSON：[{time, text}]，3–6 个",
+      "default": "[{\"time\": \"2025.02\", \"text\": \"Vibe Coding 一词走红\"}, {\"time\": \"2025.05\", \"text\": \"Claude Code 正式发布\"}, {\"time\": \"2025.09\", \"text\": \"Agent 能连续工作数小时\"}, {\"time\": \"2026.03\", \"text\": \"人人都能做小工具\"}]",
+      "type": "array"
+    },
+    {
+      "id": "highlight",
+      "label": "红笔圈出第几个（0 = 不圈）",
+      "default": "4",
+      "type": "number"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.5,
+  "license": "MIT"
+}

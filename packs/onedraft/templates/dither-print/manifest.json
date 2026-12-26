@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/dither-print",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "点阵逐行打印",
+    "en": "Dither Print"
+  },
+  "category": "story",
+  "intents": [
+    "story"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "讲历史、老照片、第一次传回来的画面",
+  "speech": "1966 年，第一张月球近照就是这样一行行传回地球的。",
+  "examples": [
+    "examples/moon.json"
+  ],
+  "parameters": [
+    {
+      "id": "text",
+      "label": "月球图下方印的一行字（可空，短）",
+      "default": "LUNA 9 · 月面",
+      "type": "text"
+    },
+    {
+      "id": "caption",
+      "label": "下面一句（可空）",
+      "default": "1966 年，第一张月面近照就是这么传回来的",
+      "type": "text"
+    },
+    {
+      "id": "header",
+      "label": "顶部纸条字（可空）",
+      "default": "FAX · 收到 1 页",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.6,
+  "license": "MIT"
+}

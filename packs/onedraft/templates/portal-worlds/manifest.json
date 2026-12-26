@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/portal-worlds",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "传送门穿越",
+    "en": "Portal Worlds"
+  },
+  "category": "story",
+  "intents": [
+    "fun",
+    "story"
+  ],
+  "tags": [
+    "节奏点 / 调侃 / 情绪起伏",
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "穿越几个平行世界（如果换一种选择会怎样）",
+  "speech": "如果当初我没开始做视频，现在会在哪个世界？",
+  "examples": [
+    "examples/noai.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "如果你不用 AI 剪辑……",
+      "type": "text"
+    },
+    {
+      "id": "worlds",
+      "label": "宇宙 JSON：[\"…\"] 2–5 个，越来越离谱",
+      "default": "[\"一条视频剪 3 天\", \"字幕一个字一个字敲\", \"剪完发现忘了开麦\"]",
+      "type": "array"
+    },
+    {
+      "id": "final",
+      "label": "最后回到的宇宙",
+      "default": "这个宇宙：一句话出草稿",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.7,
+  "license": "MIT"
+}

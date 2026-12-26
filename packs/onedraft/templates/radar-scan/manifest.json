@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/radar-scan",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "雷达扫描",
+    "en": "Radar Scan"
+  },
+  "category": "story",
+  "intents": [
+    "evidence",
+    "news"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘",
+    "新闻 / 资讯 / 发布"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "扫描一圈，目标一个个被发现",
+  "speech": "我扫了一遍最近的热门选题，发现这几个机会。",
+  "examples": [
+    "examples/week.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "这周 AI 圈的信号",
+      "type": "text"
+    },
+    {
+      "id": "blips",
+      "label": "目标 JSON：[{label, angle: 0–360, dist: 0–1, hot?: true}] 2–6 个",
+      "default": "[{\"label\": \"Claude 新模型\", \"angle\": 40, \"dist\": 0.7, \"hot\": true}, {\"label\": \"剪映 AI 字幕\", \"angle\": 130, \"dist\": 0.5}, {\"label\": \"Sora 开放\", \"angle\": 220, \"dist\": 0.8}, {\"label\": \"Grok 定时任务\", \"angle\": 300, \"dist\": 0.4}]",
+      "type": "array"
+    },
+    {
+      "id": "callout",
+      "label": "最后一句（可空）",
+      "default": "最强信号：Claude 新模型",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.1,
+  "license": "MIT"
+}

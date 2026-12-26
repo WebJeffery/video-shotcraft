@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/microscope-zoom",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "显微镜下",
+    "en": "Microscope Zoom"
+  },
+  "category": "data",
+  "intents": [
+    "number",
+    "evidence"
+  ],
+  "tags": [
+    "一个关键数字",
+    "证据 / 辟谣 / 核对 / 揭秘"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "放大看细节，一级级放大找到关键",
+  "speech": "放大到每一帧看，问题出在第三秒。",
+  "examples": [
+    "examples/hook.json"
+  ],
+  "parameters": [
+    {
+      "id": "levels",
+      "label": "放大的层级 JSON：[{label, mag}] 2–4 级",
+      "default": "[{\"label\": \"一条视频\", \"mag\": \"×1\"}, {\"label\": \"前 3 秒\", \"mag\": \"×10\"}, {\"label\": \"第一句话\", \"mag\": \"×100\"}]",
+      "type": "array"
+    },
+    {
+      "id": "finding",
+      "label": "最后的发现",
+      "default": "决定 70% 的人走不走",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.1,
+  "license": "MIT"
+}

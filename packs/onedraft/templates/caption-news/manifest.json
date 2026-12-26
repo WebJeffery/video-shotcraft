@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/caption-news",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "字幕新闻",
+    "en": "Caption News"
+  },
+  "category": "story",
+  "intents": [
+    "news"
+  ],
+  "tags": [
+    "新闻 / 资讯 / 发布"
+  ],
+  "tone": "新闻",
+  "slot": "body",
+  "description": "静音也能看懂的大字新闻，适合信息密集的资讯句",
+  "speech": "Claude 新版本：长文更稳，价格不变。",
+  "examples": [
+    "examples/bees.json"
+  ],
+  "parameters": [
+    {
+      "id": "kicker",
+      "label": "左上角标签",
+      "default": "一分钟新闻",
+      "type": "text"
+    },
+    {
+      "id": "lines",
+      "label": "大字句子 JSON：[\"…\"] 2–5 句，数字会自动高亮",
+      "default": "[\"美国一年死掉 130 万箱蜜蜂\", \"蜂箱总数却涨了 6%\", \"因为养蜂人每年都在补\"]",
+      "type": "array"
+    },
+    {
+      "id": "source",
+      "label": "来源（可空）",
+      "default": "来源：美国农业部",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.3,
+  "license": "MIT"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "onedraft/bo-branch",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·分支图",
+    "en": "Bo Branch"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept"
+  ],
+  "tags": [
+    "定义 / 讲一个概念"
+  ],
+  "tone": "清爽",
+  "slot": "body",
+  "description": "一个东西分出几条（仓库 → 工作区、需求 → 分工）：根卡 + 黑线 + 分支卡",
+  "speech": "同一个仓库，开两个工作区，互不打架。",
+  "examples": [
+    "examples/default.json",
+    "examples/three.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "一个仓库，两个工作区",
+      "type": "text"
+    },
+    {
+      "id": "root",
+      "label": "根卡 JSON：{title, desc, color?}",
+      "default": "{\"title\": \"main\", \"desc\": \"同一个仓库\", \"color\": \"yellow\"}",
+      "type": "text"
+    },
+    {
+      "id": "branches",
+      "label": "分支 JSON：[{title, desc, color?}]（2–3 个）",
+      "default": "[{\"title\": \"notes-ui\", \"desc\": \"界面任务 · 独立目录\", \"color\": \"mint\"}, {\"title\": \"notes-docs\", \"desc\": \"文档任务 · 独立目录\", \"color\": \"pink\"}]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 3.9,
+  "license": "MIT"
+}

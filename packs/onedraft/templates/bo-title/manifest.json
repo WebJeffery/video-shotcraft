@@ -1,0 +1,56 @@
+{
+  "id": "onedraft/bo-title",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·片头",
+    "en": "Bo Title"
+  },
+  "category": "intro",
+  "intents": [
+    "hook"
+  ],
+  "tags": [
+    "开场钩子 / 片名"
+  ],
+  "tone": "趣味",
+  "slot": "open",
+  "description": "片头亮片名：方块头机器人掉下来 + 樱桃红标题块；BotOffice 风格片的默认片头",
+  "speech": "这期聊聊我的 AI 同事们。",
+  "examples": [
+    "examples/default.json",
+    "examples/launch.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（≤10 字）",
+      "default": "我的 AI 同事们",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "副标题胶囊（可空）",
+      "default": "一人公司 · 第 12 期",
+      "type": "text"
+    },
+    {
+      "id": "hat",
+      "label": "机器人帽子颜色：red / yellow / pink / mint / sky / lilac",
+      "default": "red",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 3.9,
+  "license": "MIT"
+}

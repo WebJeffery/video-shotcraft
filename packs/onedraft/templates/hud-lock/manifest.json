@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/hud-lock",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "界面锁定扫描",
+    "en": "Hud Lock"
+  },
+  "category": "story",
+  "intents": [
+    "evidence",
+    "number"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘",
+    "一个关键数字"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "锁定一个目标做分析，读数一条条打出来",
+  "speech": "我把这个爆款标题放进去分析了一下。",
+  "examples": [
+    "examples/title.json"
+  ],
+  "parameters": [
+    {
+      "id": "target",
+      "label": "锁定的目标",
+      "default": "爆款标题",
+      "type": "text"
+    },
+    {
+      "id": "readouts",
+      "label": "读数 JSON：[{k, v}] 2–5 条",
+      "default": "[{\"k\": \"字数\", \"v\": \"14 字\"}, {\"k\": \"数字\", \"v\": \"有 ✓\"}, {\"k\": \"反差\", \"v\": \"强\"}, {\"k\": \"预测点击率\", \"v\": \"8.7%\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.57,
+  "license": "MIT"
+}

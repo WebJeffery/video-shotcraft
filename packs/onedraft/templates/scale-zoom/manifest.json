@@ -1,0 +1,45 @@
+{
+  "id": "onedraft/scale-zoom",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "尺度漫游",
+    "en": "Scale Zoom"
+  },
+  "category": "data",
+  "intents": [
+    "trend",
+    "number"
+  ],
+  "tags": [
+    "数据趋势 / 占比 / 排名 / 规模",
+    "一个关键数字"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "从大到小一层层缩，讲规模 / 筛选",
+  "speech": "全网 1 亿条视频，推给你 300 条，你只看完 1 条。",
+  "examples": [
+    "examples/funnel.json"
+  ],
+  "parameters": [
+    {
+      "id": "stops",
+      "label": "站点 JSON：[{icon, label, scale}] 3–6 个，按顺序",
+      "default": "[{\"icon\": \"🌍\", \"label\": \"全网的视频\", \"scale\": \"每天 1 亿条\"}, {\"icon\": \"📱\", \"label\": \"你的推荐页\", \"scale\": \"每天 300 条\"}, {\"icon\": \"👀\", \"label\": \"你停下来看的\", \"scale\": \"每天 20 条\"}, {\"icon\": \"❤️\", \"label\": \"你点了关注的\", \"scale\": \"每天 1 条\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.5,
+  "license": "MIT"
+}

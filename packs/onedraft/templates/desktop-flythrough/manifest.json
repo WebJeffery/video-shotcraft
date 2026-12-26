@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/desktop-flythrough",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "应用间穿梭",
+    "en": "Desktop Flythrough"
+  },
+  "category": "demo",
+  "intents": [
+    "demo",
+    "process"
+  ],
+  "tags": [
+    "演示操作（没有录屏时）",
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "一份东西在几个 App 之间流转（Obsidian→剪映→发布）",
+  "speech": "笔记写完，自动进剪映，剪好直接发出去。",
+  "examples": [
+    "examples/note.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一条笔记，自己走完全程",
+      "type": "text"
+    },
+    {
+      "id": "apps",
+      "label": "应用卡片 JSON：[{name, icon, note?}] 3–6 个，按经过顺序",
+      "default": "[{\"name\": \"微信\", \"icon\": \"💬\", \"note\": \"收到一段话\"}, {\"name\": \"Obsidian\", \"icon\": \"📝\", \"note\": \"存成笔记\"}, {\"name\": \"Claude\", \"icon\": \"✳️\", \"note\": \"改写成文案\"}, {\"name\": \"剪映\", \"icon\": \"🎬\", \"note\": \"变成视频\"}]",
+      "type": "array"
+    },
+    {
+      "id": "item",
+      "label": "被传来传去的东西",
+      "default": "📄 灵感",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.1,
+  "license": "MIT"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/option-wall",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "多方案对比",
+    "en": "Option Wall"
+  },
+  "category": "compare",
+  "intents": [
+    "options"
+  ],
+  "tags": [
+    "多方案比较 / 选型 / 优先级"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "几个方案摆一墙，标价格 / 优缺点",
+  "speech": "市面上五个剪辑工具，我都试过了。",
+  "examples": [
+    "examples/writing-tools.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "AI 写作工具怎么选？",
+      "type": "text"
+    },
+    {
+      "id": "options",
+      "label": "方案 JSON：[{name, tag?, points:[..]}]，2–4 个",
+      "default": "[{\"name\": \"Claude\", \"tag\": \"长文\", \"points\": [\"逻辑稳\", \"文风自然\", \"上下文长\"]}, {\"name\": \"ChatGPT\", \"tag\": \"全能\", \"points\": [\"插件多\", \"联网快\", \"出图方便\"]}, {\"name\": \"Kimi\", \"tag\": \"中文\", \"points\": [\"读长文档\", \"免费额度多\", \"中文语感好\"]}]",
+      "type": "array"
+    },
+    {
+      "id": "winner",
+      "label": "推荐的方案序号（0 = 不推荐）",
+      "default": "1",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 9.6,
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+[
+  ["intro","开场与预告","Openers",["hook","agenda"]],
+  ["ideas","概念与观点","Ideas",["pain","concept","quote"]],
+  ["compare","清单与对比","Comparisons",["list","compare","options"]],
+  ["data","数据与趋势","Data",["number","trend","growth","time"]],
+  ["process","流程与原理","Processes",["process","structure","cause"]],
+  ["demo","操作与演示","Demos",["demo","over"]],
+  ["story","故事与表达","Stories",["story","news","evidence","fun"]],
+  ["outro","转场与结尾","Transitions & endings",["turn","recap","cta"]]
+]

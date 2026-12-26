@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/funnel",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "漏斗筛选",
+    "en": "Funnel"
+  },
+  "category": "data",
+  "intents": [
+    "trend",
+    "process"
+  ],
+  "tags": [
+    "数据趋势 / 占比 / 排名 / 规模",
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "层层筛选、转化率",
+  "speech": "1000 个人看到，100 个点进来，最后 3 个下单。",
+  "examples": [
+    "examples/leads.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "Bot 一晚上帮你筛了多少人",
+      "type": "text"
+    },
+    {
+      "id": "stages",
+      "label": "层 JSON：[{label, value}]，从上到下，2–5 层",
+      "default": "[{\"label\": \"找到线索\", \"value\": \"2000\"}, {\"label\": \"发出邮件\", \"value\": \"200\"}, {\"label\": \"收到回复\", \"value\": \"36\"}, {\"label\": \"约到通话\", \"value\": \"10\"}]",
+      "type": "array"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "你睡觉的时候，它在干活",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.1,
+  "license": "MIT"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/spy-titles",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "间谍片头",
+    "en": "Spy Titles"
+  },
+  "category": "intro",
+  "intents": [
+    "hook"
+  ],
+  "tags": [
+    "开场钩子 / 片名"
+  ],
+  "tone": "复古",
+  "slot": "open",
+  "description": "复古间谍片头，碎片拼出片名，悬疑感开场",
+  "speech": "代号 OneDraft，任务：一个人做完整条视频。",
+  "examples": [
+    "examples/bot.json"
+  ],
+  "parameters": [
+    {
+      "id": "kicker",
+      "label": "片名上方小字（可空）",
+      "default": "你的账号名 出品",
+      "type": "text"
+    },
+    {
+      "id": "title",
+      "label": "片名（短）",
+      "default": "偷走你时间的 Bot",
+      "type": "text"
+    },
+    {
+      "id": "subtitle",
+      "label": "片名下方一句（可空）",
+      "default": "一场 24 小时的追踪",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.9,
+  "license": "MIT"
+}

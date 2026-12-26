@@ -1,0 +1,75 @@
+{
+  "id": "onedraft/agent-sim",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "小人模拟",
+    "en": "Agent Sim"
+  },
+  "category": "data",
+  "intents": [
+    "trend",
+    "growth"
+  ],
+  "tags": [
+    "数据趋势 / 占比 / 排名 / 规模",
+    "成长 / 升级 / 进度 / 坚持"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "讲一群人随时间的此消彼长（留存、淘汰、传播）",
+  "speech": "100 个说要日更的人，一年后还在更的，只剩 15 个。",
+  "examples": [
+    "examples/daily.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "坚持日更的人，一年后还剩多少",
+      "type": "text"
+    },
+    {
+      "id": "a",
+      "label": "A 组 JSON：{name, start: 0–1}（开始时占比）",
+      "default": "{\"name\": \"还在更\", \"start\": 0.9}",
+      "type": "object"
+    },
+    {
+      "id": "b",
+      "label": "B 组名字",
+      "default": "停更了",
+      "type": "text"
+    },
+    {
+      "id": "end",
+      "label": "结束时 A 组占比（0–1）",
+      "default": "0.15",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "几代 / 几个阶段（3–12）",
+      "default": "12",
+      "type": "text"
+    },
+    {
+      "id": "unit",
+      "label": "代的单位",
+      "default": "个月",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 8.4,
+  "license": "MIT"
+}

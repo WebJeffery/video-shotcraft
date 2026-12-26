@@ -1,0 +1,64 @@
+{
+  "id": "onedraft/color-wipe",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "色块转场",
+    "en": "Color Wipe"
+  },
+  "category": "outro",
+  "intents": [
+    "turn",
+    "over"
+  ],
+  "tags": [
+    "转场 / 章节切换",
+    "叠在录屏 / 实拍上"
+  ],
+  "tone": "高级",
+  "slot": "turn",
+  "description": "整屏色块扫过 + 一句大字，强转场或强调",
+  "speech": "但是，问题来了。",
+  "examples": [
+    "examples/codex-remotion.json",
+    "examples/new-section.json"
+  ],
+  "parameters": [
+    {
+      "id": "text",
+      "label": "大字",
+      "default": "Codex + Remotion",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "下方小字（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "color",
+      "label": "色块颜色（可空，默认风格包强调色）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停留秒数",
+      "default": "1.0",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 1.9,
+  "license": "MIT"
+}

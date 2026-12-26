@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/before-after",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "前后对比",
+    "en": "Before After"
+  },
+  "category": "compare",
+  "intents": [
+    "compare"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "同一件事改之前 / 改之后，强调变化",
+  "speech": "以前剪一条要 3 小时，现在 20 分钟。",
+  "examples": [
+    "examples/weekly-report.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "用 AI 之后，周报时间",
+      "type": "text"
+    },
+    {
+      "id": "left",
+      "label": "之前 JSON：{label, value, unit, sub?}",
+      "default": "{\"label\": \"之前\", \"value\": 180, \"unit\": \"分钟\", \"sub\": \"翻聊天记录、凑字数\"}",
+      "type": "object"
+    },
+    {
+      "id": "right",
+      "label": "之后 JSON：{label, value, unit, sub?}",
+      "default": "{\"label\": \"之后\", \"value\": 15, \"unit\": \"分钟\", \"sub\": \"一句话交给 Claude\"}",
+      "type": "object"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.3,
+  "license": "MIT"
+}

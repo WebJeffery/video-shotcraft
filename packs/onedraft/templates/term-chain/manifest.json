@@ -1,0 +1,66 @@
+{
+  "id": "onedraft/term-chain",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "概念换算卡",
+    "en": "Term Chain"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept",
+    "list"
+  ],
+  "tags": [
+    "定义 / 讲一个概念",
+    "列清单 / 盘点几个"
+  ],
+  "tone": "清爽",
+  "slot": "over",
+  "description": "画面上方白底小卡：名词 → 比喻、中心卡 + 卫星标签、几张卡串成链条；绿幕叠在口播上，一句一换",
+  "speech": "Token 就是话费，API 就是插座。",
+  "examples": [
+    "examples/agent-chain.json",
+    "examples/paper-chain.json",
+    "examples/skill-tags.json",
+    "examples/token-pair.json"
+  ],
+  "parameters": [
+    {
+      "id": "cards",
+      "label": "卡片 JSON：[{icon, name, sub?}]（1–4 张；icon 写 emoji 或 1–2 个字）",
+      "default": "[{\"icon\": \"🪙\", \"name\": \"TOKEN\", \"sub\": \"使用额度\"}, {\"icon\": \"📞\", \"name\": \"话费\", \"sub\": \"用多少扣多少\"}]",
+      "type": "array"
+    },
+    {
+      "id": "tags",
+      "label": "卫星标签 JSON：[\"…\"]（填了就是「中心卡 + 标签」模式，只用第一张卡）",
+      "default": "[]",
+      "type": "text"
+    },
+    {
+      "id": "pos",
+      "label": "位置：top（画面上方，默认，给顶部标题条留位）/ middle",
+      "default": "top",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "全部出完后停几秒（口播一句一换时用 1 左右）",
+      "default": "1.2",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：green（叠在口播上，默认）/ paper / white",
+      "default": "green",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 2.25,
+  "license": "MIT"
+}

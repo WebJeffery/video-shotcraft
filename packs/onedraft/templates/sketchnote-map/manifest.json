@@ -1,0 +1,53 @@
+{
+  "id": "onedraft/sketchnote-map",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "视觉笔记",
+    "en": "Sketchnote Map"
+  },
+  "category": "outro",
+  "intents": [
+    "recap",
+    "structure",
+    "agenda"
+  ],
+  "tags": [
+    "回顾总结",
+    "框架 / 层级 / 组成 / 原理",
+    "预告本期内容"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "中间一个主题，四周长出要点，像视觉笔记",
+  "speech": "围绕「个人品牌」，我总结了六个关键词。",
+  "examples": [
+    "examples/opc.json"
+  ],
+  "parameters": [
+    {
+      "id": "center",
+      "label": "中心主题",
+      "default": "一人公司",
+      "type": "text"
+    },
+    {
+      "id": "branches",
+      "label": "分支 JSON：[{icon, text}] 3–6 个",
+      "default": "[{\"icon\": \"💡\", \"text\": \"一个好产品\"}, {\"icon\": \"📣\", \"text\": \"一个内容号\"}, {\"icon\": \"🤖\", \"text\": \"一堆 Bot\"}, {\"icon\": \"💰\", \"text\": \"一个付费点\"}, {\"icon\": \"⏰\", \"text\": \"守住时间\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.55,
+  "license": "MIT"
+}

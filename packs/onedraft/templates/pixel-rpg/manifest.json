@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/pixel-rpg",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "像素 RPG 升级",
+    "en": "Pixel Rpg"
+  },
+  "category": "data",
+  "intents": [
+    "growth",
+    "options"
+  ],
+  "tags": [
+    "成长 / 升级 / 进度 / 坚持",
+    "多方案比较 / 选型 / 优先级"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "属性条上涨、LEVEL UP，学会一个技能 / 工具后的提升",
+  "speech": "学会这个 Skill，剪辑效率直接 +80。",
+  "examples": [
+    "examples/hero.json"
+  ],
+  "parameters": [
+    {
+      "id": "speaker",
+      "label": "说话的角色",
+      "default": "村长",
+      "type": "text"
+    },
+    {
+      "id": "lines",
+      "label": "对话 JSON：[\"…\"] 1–3 句",
+      "default": "[\"勇者啊，你终于学会了写提示词。\", \"现在，去打败拖延魔王吧！\"]",
+      "type": "array"
+    },
+    {
+      "id": "stats",
+      "label": "属性条 JSON：[{label, from: 0–1, to: 0–1}] 1–4 条",
+      "default": "[{\"label\": \"效率\", \"from\": 0.3, \"to\": 0.9}, {\"label\": \"产量\", \"from\": 0.2, \"to\": 0.8}, {\"label\": \"熬夜\", \"from\": 0.9, \"to\": 0.2}]",
+      "type": "array"
+    },
+    {
+      "id": "levelup",
+      "label": "升级字",
+      "default": "LEVEL UP!",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.6,
+  "license": "MIT"
+}

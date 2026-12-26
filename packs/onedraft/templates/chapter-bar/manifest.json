@@ -1,0 +1,54 @@
+{
+  "id": "onedraft/chapter-bar",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "章节条",
+    "en": "Chapter Bar"
+  },
+  "category": "outro",
+  "intents": [
+    "turn"
+  ],
+  "tags": [
+    "转场 / 章节切换"
+  ],
+  "tone": "纸感",
+  "slot": "turn",
+  "description": "章节切换条（工作台按 chapter 自动加，一般不用手写）",
+  "speech": "第二部分：怎么写导演稿。",
+  "examples": [
+    "examples/chapters-paper.json",
+    "examples/progress-short.json",
+    "examples/progress.json"
+  ],
+  "parameters": [
+    {
+      "id": "chapters",
+      "label": "章节 JSON",
+      "default": "[\"开场 · 3 个问题\", \"剪藏插件\", \"Anywhere\", \"推荐 Bot\", \"记忆管家\", \"收尾\"]",
+      "type": "array"
+    },
+    {
+      "id": "current",
+      "label": "当前章节（从 1 开始）",
+      "default": "2",
+      "type": "number"
+    },
+    {
+      "id": "bg",
+      "label": "背景：green（叠加用）/ paper",
+      "default": "green",
+      "type": "text"
+    }
+  ],
+  "hidden": [
+    "durations",
+    "mode"
+  ],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 1.0,
+  "license": "MIT"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/newsreel",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "老电影字幕卡",
+    "en": "Newsreel"
+  },
+  "category": "story",
+  "intents": [
+    "story",
+    "news"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物",
+    "新闻 / 资讯 / 发布"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "老电影字幕卡，讲过去的事或复古调侃",
+  "speech": "很久很久以前，剪一条视频要一整天。",
+  "examples": [
+    "examples/charleston.json"
+  ],
+  "parameters": [
+    {
+      "id": "cards",
+      "label": "字幕卡 JSON：[\"…\"] 1–4 张，一张一句",
+      "default": "[\"1926 年，报纸说：\", \"跳查尔斯顿舞会跳坏膝盖。\", \"孩子们照跳不误。\"]",
+      "type": "array"
+    },
+    {
+      "id": "hold",
+      "label": "每张停几秒",
+      "default": "1.8",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.95,
+  "license": "MIT"
+}

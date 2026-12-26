@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/chat-thread",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "聊天对话",
+    "en": "Chat Thread"
+  },
+  "category": "demo",
+  "intents": [
+    "demo",
+    "story"
+  ],
+  "tags": [
+    "演示操作（没有录屏时）",
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "群聊 / 私聊 / 和 AI 对话的过程，一条条气泡出现",
+  "speech": "我在群里 @ 了一下 Bot，它两秒就回了。",
+  "examples": [
+    "examples/bot-group.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "在群里 @ 一下，Bot 就开工",
+      "type": "text"
+    },
+    {
+      "id": "app",
+      "label": "聊天窗口名",
+      "default": "AI 工作群（3）",
+      "type": "text"
+    },
+    {
+      "id": "messages",
+      "label": "消息 JSON：[{from: me|other|bot, name?, text}]",
+      "default": "[{\"from\": \"other\", \"name\": \"小王\", \"text\": \"周报谁来写？😭\"}, {\"from\": \"me\", \"text\": \"@Grok Bot 把本周会议记录整理成周报\"}, {\"from\": \"bot\", \"name\": \"Grok Bot\", \"text\": \"收到！读取 12 份记录中……\"}, {\"from\": \"bot\", \"name\": \"Grok Bot\", \"text\": \"✓ 周报已生成，按 3 个项目分组，已发到群文件\"}, {\"from\": \"other\", \"name\": \"小王\", \"text\": \"？？？这就好了\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 10.25,
+  "license": "MIT"
+}

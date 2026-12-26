@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/recap",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "回顾总结",
+    "en": "Recap"
+  },
+  "category": "outro",
+  "intents": [
+    "recap"
+  ],
+  "tags": [
+    "回顾总结"
+  ],
+  "tone": "纸感",
+  "slot": "end",
+  "description": "最标准的回顾总结",
+  "speech": "总结一下今天的三个要点。",
+  "examples": [
+    "examples/episode.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "今天这期你学到了",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "要点 JSON，2–5 条",
+      "default": "[\"Agent 是能自己把事做完的 AI\", \"PARA 用四个文件夹管好笔记\", \"先搭系统，再换工具\"]",
+      "type": "array"
+    },
+    {
+      "id": "cta",
+      "label": "结尾引导（可空）",
+      "default": "觉得有用就点个收藏吧",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.1,
+  "license": "MIT"
+}

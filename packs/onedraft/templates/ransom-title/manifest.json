@@ -1,0 +1,59 @@
+{
+  "id": "onedraft/ransom-title",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "剪报拼字",
+    "en": "Ransom Title"
+  },
+  "category": "intro",
+  "intents": [
+    "hook",
+    "quote",
+    "recap"
+  ],
+  "tags": [
+    "开场钩子 / 片名",
+    "金句 / 观点 / 结论",
+    "回顾总结"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "杂志剪下的字母一个个拍上来拼成大字，旁边贴圈注和便利贴；适合风格展示、结尾点题、关键词定格",
+  "speech": "更多的动效风格，我整理成了一份文档。",
+  "examples": [
+    "examples/style.json"
+  ],
+  "parameters": [
+    {
+      "id": "word",
+      "label": "拼的大字（英文或短中文，≤6 个字最好看）",
+      "default": "STYLE",
+      "type": "text"
+    },
+    {
+      "id": "tags",
+      "label": "圈注小标签 JSON：[\"…\"] 0–3 个",
+      "default": "[\"定格动效\", \"拼贴风\"]",
+      "type": "array"
+    },
+    {
+      "id": "note",
+      "label": "便利贴上的字 JSON：[\"…\"] 0–3 行（可空）",
+      "default": "[\"一张提示词\", \"换个风格\", \"直接复用\"]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper（默认）/ green（叠在口播上）/ white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.9,
+  "license": "MIT"
+}

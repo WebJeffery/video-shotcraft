@@ -1,0 +1,63 @@
+{
+  "id": "onedraft/case-file",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "复古案卷",
+    "en": "Case File"
+  },
+  "category": "story",
+  "intents": [
+    "evidence",
+    "recap"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘",
+    "回顾总结"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "把一个人 / 工具 / 案例当成案卷建档，最后盖章定性",
+  "speech": "这个爆款我拆了一遍：标题、开头、结构，全在这儿。",
+  "examples": [
+    "examples/procras.json"
+  ],
+  "parameters": [
+    {
+      "id": "subject",
+      "label": "档案对象",
+      "default": "拖延症",
+      "type": "text"
+    },
+    {
+      "id": "photo",
+      "label": "照片位置放的 emoji / 字",
+      "default": "🛋",
+      "type": "text"
+    },
+    {
+      "id": "fields",
+      "label": "字段 JSON：[{k, v}] 2–5 条",
+      "default": "[{\"k\": \"作案时间\", \"v\": \"每天晚上 9 点后\"}, {\"k\": \"作案手法\", \"v\": \"「先刷一会儿手机」\"}, {\"k\": \"受害者\", \"v\": \"三个没剪完的视频\"}]",
+      "type": "array"
+    },
+    {
+      "id": "verdict",
+      "label": "结案章",
+      "default": "已结案",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.97,
+  "license": "MIT"
+}

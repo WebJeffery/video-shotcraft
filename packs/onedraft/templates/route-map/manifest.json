@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/route-map",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "路线图",
+    "en": "Route Map"
+  },
+  "category": "process",
+  "intents": [
+    "process",
+    "growth"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流",
+    "成长 / 升级 / 进度 / 坚持"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "学习 / 成长路线图，几个站点",
+  "speech": "零基础学 AI 剪辑，按这条路线走。",
+  "examples": [
+    "examples/ai-learning.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "我的 AI 学习路线",
+      "type": "text"
+    },
+    {
+      "id": "stations",
+      "label": "站点 JSON：[{name, sub?}]，3–7 站",
+      "default": "[{\"name\": \"会提问\", \"sub\": \"第 1 周\"}, {\"name\": \"会写提示词\", \"sub\": \"第 2 周\"}, {\"name\": \"用 AI 写作\", \"sub\": \"第 1 月\"}, {\"name\": \"搭工作流\", \"sub\": \"第 2 月\"}, {\"name\": \"做自己的 Agent\", \"sub\": \"第 3 月\"}]",
+      "type": "array"
+    },
+    {
+      "id": "highlight",
+      "label": "终点后加大号站牌（1 = 加）",
+      "default": "1",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.7,
+  "license": "MIT"
+}

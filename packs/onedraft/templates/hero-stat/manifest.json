@@ -1,0 +1,67 @@
+{
+  "id": "onedraft/hero-stat",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "大数字",
+    "en": "Hero Stat"
+  },
+  "category": "data",
+  "intents": [
+    "number"
+  ],
+  "tags": [
+    "一个关键数字"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "一个大数字翻滚计数 + 单位 + 换算",
+  "speech": "用了一个月，我省下了 1280 分钟。",
+  "examples": [
+    "examples/saved.json"
+  ],
+  "parameters": [
+    {
+      "id": "pre",
+      "label": "数字上面一行",
+      "default": "用了一个月，我省下了",
+      "type": "text"
+    },
+    {
+      "id": "number",
+      "label": "数字（只写数字）",
+      "default": "1280",
+      "type": "text"
+    },
+    {
+      "id": "unit",
+      "label": "单位",
+      "default": "分钟",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "下面一句（可空）",
+      "default": "≈ 21 个小时，差不多三个工作日",
+      "type": "text"
+    },
+    {
+      "id": "chip",
+      "label": "角标（可空）",
+      "default": "↑ 每周 5 小时",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.48,
+  "license": "MIT"
+}

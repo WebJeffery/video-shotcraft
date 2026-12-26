@@ -1,0 +1,89 @@
+{
+  "id": "onedraft/score-gauge",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "分数仪表盘",
+    "en": "Score Gauge"
+  },
+  "category": "compare",
+  "intents": [
+    "compare",
+    "number",
+    "growth"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化",
+    "一个关键数字",
+    "成长 / 升级 / 进度 / 坚持"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "分数从旧分摆到新分，讲提升",
+  "speech": "上一版 42 分，这一版 66 分。",
+  "examples": [
+    "examples/upgrade.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "加强版到底强多少？",
+      "type": "text"
+    },
+    {
+      "id": "from",
+      "label": "起始分",
+      "default": "42",
+      "type": "text"
+    },
+    {
+      "id": "to",
+      "label": "最终分",
+      "default": "66",
+      "type": "text"
+    },
+    {
+      "id": "max",
+      "label": "满分",
+      "default": "100",
+      "type": "text"
+    },
+    {
+      "id": "unit",
+      "label": "单位",
+      "default": "分",
+      "type": "text"
+    },
+    {
+      "id": "from_label",
+      "label": "起始分的说明",
+      "default": "上一版",
+      "type": "text"
+    },
+    {
+      "id": "to_label",
+      "label": "最终分的说明",
+      "default": "这一版",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "底部一句（可空）",
+      "default": "四组对比，一条都没手动改",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.4,
+  "license": "MIT"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "onedraft/game-show",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "节奏综艺",
+    "en": "Game Show"
+  },
+  "category": "story",
+  "intents": [
+    "fun",
+    "agenda"
+  ],
+  "tags": [
+    "节奏点 / 调侃 / 情绪起伏",
+    "预告本期内容"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "综艺感的出场 + 成绩单，适合盘点比赛结果",
+  "speech": "五个 AI 同台比剪辑，成绩出来了。",
+  "examples": [
+    "examples/ai.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "AI 这三年，踩着拍子来",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "依次登场 JSON：[{label, tag?}] 3–8 个",
+      "default": "[{\"label\": \"ChatGPT\", \"tag\": \"2022\"}, {\"label\": \"Claude\", \"tag\": \"2023\"}, {\"label\": \"Sora\", \"tag\": \"2024\"}, {\"label\": \"Agent\", \"tag\": \"2025\"}, {\"label\": \"你的 Bot\", \"tag\": \"2026\"}]",
+      "type": "array"
+    },
+    {
+      "id": "grade",
+      "label": "成绩单大字",
+      "default": "S",
+      "type": "text"
+    },
+    {
+      "id": "result",
+      "label": "成绩单一句",
+      "default": "全连击：你一个都没错过",
+      "type": "text"
+    },
+    {
+      "id": "beat",
+      "label": "每拍秒数",
+      "default": "0.6",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.6,
+  "license": "MIT"
+}

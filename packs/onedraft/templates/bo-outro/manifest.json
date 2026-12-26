@@ -1,0 +1,56 @@
+{
+  "id": "onedraft/bo-outro",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·片尾",
+    "en": "Bo Outro"
+  },
+  "category": "outro",
+  "intents": [
+    "cta"
+  ],
+  "tags": [
+    "引导关注 / 导流 / 下期"
+  ],
+  "tone": "趣味",
+  "slot": "end",
+  "description": "收尾 / 下期见：方块机器人 + 一句标语 + 账号胶囊；配 botoffice-night 是夜景版",
+  "speech": "人下班了，办公室还亮着，我们下期见。",
+  "examples": [
+    "examples/default.json",
+    "examples/paper.json"
+  ],
+  "parameters": [
+    {
+      "id": "line",
+      "label": "标语前半句",
+      "default": "人下班了，",
+      "type": "text"
+    },
+    {
+      "id": "line2",
+      "label": "标语后半句（换色，可空）",
+      "default": "办公室还亮着",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "胶囊（可空）",
+      "default": "下期见 · 你的账号名",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 3.9,
+  "license": "MIT"
+}

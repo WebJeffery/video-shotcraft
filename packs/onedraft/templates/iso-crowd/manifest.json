@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/iso-crowd",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "等距小人场景",
+    "en": "Iso Crowd"
+  },
+  "category": "story",
+  "intents": [
+    "story",
+    "trend"
+  ],
+  "tags": [
+    "讲故事 / 场景 / 人物",
+    "数据趋势 / 占比 / 排名 / 规模"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "讲一群人、一个团队、不同角色站位",
+  "speech": "一个人的公司，其实有五个 AI 同事。",
+  "examples": [
+    "examples/opc.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一个人的公司，其实有 5 个岗位",
+      "type": "text"
+    },
+    {
+      "id": "people",
+      "label": "小人 JSON：[{label, color?}] 2–8 个",
+      "default": "[{\"label\": \"选题\"}, {\"label\": \"编剧\"}, {\"label\": \"剪辑\"}, {\"label\": \"运营\"}, {\"label\": \"客服\"}]",
+      "type": "array"
+    },
+    {
+      "id": "center",
+      "label": "地板中间的字（可空）",
+      "default": "全是你",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.95,
+  "license": "MIT"
+}

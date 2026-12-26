@@ -1,0 +1,84 @@
+{
+  "id": "onedraft/station-path",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "站点路线",
+    "en": "Station Path"
+  },
+  "category": "outro",
+  "intents": [
+    "turn",
+    "process",
+    "time"
+  ],
+  "tags": [
+    "转场 / 章节切换",
+    "流程 / 步骤 / 工作流",
+    "时间线 / 历程"
+  ],
+  "tone": "纸感",
+  "slot": "turn",
+  "description": "长视频章节切换，小人走到下一站",
+  "speech": "第二站：写稿。",
+  "examples": [
+    "examples/first-stop.json",
+    "examples/vibe-coding.json"
+  ],
+  "parameters": [
+    {
+      "id": "stations",
+      "label": "站点 JSON：[\"名字\"] 或 [{name, desc?}]",
+      "default": "[\"和 AI 聊天\", \"让它做规划\", \"vibe coding\", \"Harness\", \"工作台\"]",
+      "type": "array"
+    },
+    {
+      "id": "current",
+      "label": "当前第几站（从 1 开始）",
+      "default": "3",
+      "type": "text"
+    },
+    {
+      "id": "title",
+      "label": "本站大标题（可空，默认用站点名）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "accent",
+      "label": "标题里要标强调色的词（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "desc",
+      "label": "标题下一句（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "kicker",
+      "label": "左上小字（可空，默认 STATION N · 站名）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "mascot",
+      "label": "小人：on / off",
+      "default": "on",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.88,
+  "license": "MIT"
+}

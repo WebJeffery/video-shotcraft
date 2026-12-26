@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/guide-card",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "导流小卡",
+    "en": "Guide Card"
+  },
+  "category": "outro",
+  "intents": [
+    "cta"
+  ],
+  "tags": [
+    "引导关注 / 导流 / 下期"
+  ],
+  "tone": "纸感",
+  "slot": "end",
+  "description": "引导关注、评论、领取资料的小卡",
+  "speech": "模板我放在评论区了，自己去领。",
+  "examples": [
+    "examples/bot-town.json"
+  ],
+  "parameters": [
+    {
+      "id": "label",
+      "label": "小标签",
+      "default": "往期 · 第 3 期",
+      "type": "text"
+    },
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "100 个 Bot 小镇",
+      "type": "text"
+    },
+    {
+      "id": "corner",
+      "label": "位置：tl / tr / bl / br",
+      "default": "tl",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停留秒数",
+      "default": "3",
+      "type": "number"
+    },
+    {
+      "id": "bg",
+      "label": "背景：green（叠加用）/ paper",
+      "default": "green",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.05,
+  "license": "MIT"
+}

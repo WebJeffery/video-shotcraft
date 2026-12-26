@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/thermal-camera",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "热成像找热点",
+    "en": "Thermal Camera"
+  },
+  "category": "story",
+  "intents": [
+    "evidence",
+    "pain"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘",
+    "痛点 / 焦虑场景"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "扫一遍找出「最热」的地方（最耗时、最费钱、最火）",
+  "speech": "我扫了一遍一天的时间，最烫的是这里：剪辑。",
+  "examples": [
+    "examples/time.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "你的时间都烧在哪了",
+      "type": "text"
+    },
+    {
+      "id": "spots",
+      "label": "热点 JSON：[{label, temp, x: 0–1, y: 0–1}] 2–5 个",
+      "default": "[{\"label\": \"回消息\", \"temp\": \"38°\", \"x\": 0.25, \"y\": 0.35}, {\"label\": \"找文件\", \"temp\": \"34°\", \"x\": 0.7, \"y\": 0.3}, {\"label\": \"重复剪辑\", \"temp\": \"45°\", \"x\": 0.55, \"y\": 0.7}, {\"label\": \"写周报\", \"temp\": \"29°\", \"x\": 0.2, \"y\": 0.75}]",
+      "type": "array"
+    },
+    {
+      "id": "hot",
+      "label": "最热的那个（填 label，可空）",
+      "default": "重复剪辑",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.0,
+  "license": "MIT"
+}

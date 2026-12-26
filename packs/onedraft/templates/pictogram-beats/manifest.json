@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/pictogram-beats",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "图标卡点",
+    "en": "Pictogram Beats"
+  },
+  "category": "data",
+  "intents": [
+    "trend",
+    "fun"
+  ],
+  "tags": [
+    "数据趋势 / 占比 / 排名 / 规模",
+    "节奏点 / 调侃 / 情绪起伏"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "图标踩点出现，讲比例或节奏",
+  "speech": "每 10 个人里，有 7 个刷到就划走。",
+  "examples": [
+    "examples/ai-day.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "最后出现的总结标题（可空）",
+      "default": "一个 AI 工作日",
+      "type": "text"
+    },
+    {
+      "id": "beats",
+      "label": "节拍 JSON：[{icon, text}]，3–6 个",
+      "default": "[{\"icon\": \"☀️\", \"text\": \"起床\"}, {\"icon\": \"🤖\", \"text\": \"AI 整理日程\"}, {\"icon\": \"✍️\", \"text\": \"写稿\"}, {\"icon\": \"🎬\", \"text\": \"剪辑\"}, {\"icon\": \"🌙\", \"text\": \"下班\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.55,
+  "license": "MIT"
+}

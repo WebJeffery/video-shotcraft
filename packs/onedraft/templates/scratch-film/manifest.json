@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/scratch-film",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "胶片直刻",
+    "en": "Scratch Film"
+  },
+  "category": "ideas",
+  "intents": [
+    "quote"
+  ],
+  "tags": [
+    "金句 / 观点 / 结论"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "黑底发光刻线，孤独但坚持的一句话",
+  "speech": "在黑暗里，也要自己发光。",
+  "examples": [
+    "examples/light.json"
+  ],
+  "parameters": [
+    {
+      "id": "text",
+      "label": "刻出来的一句话",
+      "default": "在黑暗里，也要自己发光",
+      "type": "text"
+    },
+    {
+      "id": "shape",
+      "label": "先刻出的形状：fish（小鱼）/ star（星星）/ heart（心）",
+      "default": "fish",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.2,
+  "license": "MIT"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "onedraft/city-symphony",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "节拍网格",
+    "en": "City Symphony"
+  },
+  "category": "data",
+  "intents": [
+    "time",
+    "fun"
+  ],
+  "tags": [
+    "时间线 / 历程",
+    "节奏点 / 调侃 / 情绪起伏"
+  ],
+  "tone": "高级",
+  "slot": "body",
+  "description": "很多小事踩着节拍堆起来（一天的节奏、一年的打卡）",
+  "speech": "365 天，每一格都是一条视频。",
+  "examples": [
+    "examples/day.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "一个博主的一天",
+      "type": "text"
+    },
+    {
+      "id": "cells",
+      "label": "格子里的词 JSON：[\"…\"] 6–16 个",
+      "default": "[\"选题\", \"查资料\", \"写稿\", \"改稿\", \"录口播\", \"补录\", \"剪辑\", \"字幕\", \"封面\", \"标题\", \"发布\", \"回评论\"]",
+      "type": "array"
+    },
+    {
+      "id": "beat",
+      "label": "每格间隔秒数",
+      "default": "0.25",
+      "type": "text"
+    },
+    {
+      "id": "then",
+      "label": "左边（以前）JSON：{label, value}",
+      "default": "{\"label\": \"以前\", \"value\": \"6 小时\"}",
+      "type": "object"
+    },
+    {
+      "id": "now",
+      "label": "右边（现在）JSON：{label, value}",
+      "default": "{\"label\": \"用了 Bot\", \"value\": \"40 分钟\"}",
+      "type": "object"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 7.1,
+  "license": "MIT"
+}

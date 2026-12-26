@@ -1,0 +1,71 @@
+{
+  "id": "onedraft/cycle",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "循环图",
+    "en": "Cycle"
+  },
+  "category": "process",
+  "intents": [
+    "structure"
+  ],
+  "tags": [
+    "框架 / 层级 / 组成 / 原理"
+  ],
+  "tone": "数据",
+  "slot": "body",
+  "description": "闭环 / 飞轮 / 循环往复的几个环节",
+  "speech": "写、发、看数据、改，这个循环转起来就停不下来。",
+  "examples": [
+    "examples/flywheel.json",
+    "examples/orbit-paper.json",
+    "examples/orbit.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "我的内容飞轮",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "环节 JSON：[\"…\"] 3–6 个，顺时针",
+      "default": "[\"选题\", \"写稿\", \"录制\", \"剪辑发布\", \"看数据复盘\"]",
+      "type": "array"
+    },
+    {
+      "id": "center",
+      "label": "中间的字（可空）",
+      "default": "每周转一圈",
+      "type": "text"
+    },
+    {
+      "id": "loops",
+      "label": "高亮转几圈（1–2）",
+      "default": "1",
+      "type": "text"
+    },
+    {
+      "id": "note",
+      "label": "底部一句（可空）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [
+    "mode"
+  ],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.8,
+  "license": "MIT"
+}

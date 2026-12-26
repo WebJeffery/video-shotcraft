@@ -1,0 +1,76 @@
+{
+  "id": "onedraft/compare-card",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "对比",
+    "en": "Compare Card"
+  },
+  "category": "compare",
+  "intents": [
+    "compare"
+  ],
+  "tags": [
+    "二选一对比 / 前后变化"
+  ],
+  "tone": "纸感",
+  "slot": "body",
+  "description": "两个东西左右各列几条优缺点",
+  "speech": "写长文选 Claude 还是 ChatGPT？我各列三条。",
+  "examples": [
+    "examples/claude-vs-gpt.json",
+    "examples/prompt-wrong-right.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "Claude vs ChatGPT：写长文选谁？",
+      "type": "text"
+    },
+    {
+      "id": "mode",
+      "label": "vs 两方对比 / wrong_right 错误 vs 正确",
+      "default": "vs",
+      "type": "text"
+    },
+    {
+      "id": "left",
+      "label": "左边（竖版为上方）JSON：{name, points[]}",
+      "default": "{\"name\":\"Claude\",\"points\":[\"长文逻辑更稳\",\"文风自然\",\"上下文更长\"]}",
+      "type": "object"
+    },
+    {
+      "id": "right",
+      "label": "右边（竖版为下方）JSON：{name, points[]}",
+      "default": "{\"name\":\"ChatGPT\",\"points\":[\"联网搜索方便\",\"插件生态多\",\"出图一体\"]}",
+      "type": "object"
+    },
+    {
+      "id": "winner",
+      "label": "红笔圈出胜者：left / right / 空",
+      "default": "left",
+      "type": "text"
+    },
+    {
+      "id": "verdict",
+      "label": "结论（可空）",
+      "default": "写长文：Claude 胜",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [
+    "reveal"
+  ],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 9.2,
+  "license": "MIT"
+}

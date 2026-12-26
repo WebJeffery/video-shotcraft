@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/synthwave-title",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "合成波片头",
+    "en": "Synthwave Title"
+  },
+  "category": "intro",
+  "intents": [
+    "hook"
+  ],
+  "tags": [
+    "开场钩子 / 片名"
+  ],
+  "tone": "科技",
+  "slot": "open",
+  "description": "霓虹复古未来感的片名",
+  "speech": "2026，AI 剪辑元年。",
+  "examples": [
+    "examples/season.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "大标题",
+      "default": "AI 剪辑 2026",
+      "type": "text"
+    },
+    {
+      "id": "sub",
+      "label": "副标题（可空）",
+      "default": "NEW SEASON",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.0,
+  "license": "MIT"
+}

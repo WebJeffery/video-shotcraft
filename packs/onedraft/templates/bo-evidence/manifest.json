@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/bo-evidence",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·证据墙",
+    "en": "Bo Evidence"
+  },
+  "category": "story",
+  "intents": [
+    "evidence"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "摆证据：几条用户反馈 / 推文 / 评论截图斜贴在墙上，胶带 + 一句结论标签（名字用真实来源或标明示例）",
+  "speech": "看看大家都怎么用它。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "大家怎么用",
+      "type": "text"
+    },
+    {
+      "id": "cards",
+      "label": "卡片 JSON：[{name, handle?, quote, tag, color?}]（2–3 张）",
+      "default": "[{\"name\": \"示例用户 A\", \"handle\": \"@sample_1\", \"quote\": \"“排队的任务回家前就跑完了。”\", \"tag\": \"出门后用手机看进度\", \"color\": \"pink\"}, {\"name\": \"示例用户 B\", \"handle\": \"@sample_2\", \"quote\": \"“三家 Agent 在一个群里接力。”\", \"tag\": \"一个群处理三个仓库\", \"color\": \"sky\"}, {\"name\": \"示例用户 C\", \"handle\": \"@sample_3\", \"quote\": \"“谁在等我回话，点一下就知道。”\", \"tag\": \"工位卡一眼看谁卡住\", \"color\": \"mint\"}]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.55,
+  "license": "MIT"
+}

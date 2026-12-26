@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/bo-phone",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·手机通知",
+    "en": "Bo Phone"
+  },
+  "category": "demo",
+  "intents": [
+    "demo"
+  ],
+  "tags": [
+    "演示操作（没有录屏时）"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "人不在时后台进度 / 手机上收到通知：手机升起，通知一条条落下",
+  "speech": "早上醒来，手机上已经是同事们的进度。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "你不在的时候",
+      "type": "text"
+    },
+    {
+      "id": "desc",
+      "label": "说明（可空，可用 \\n 换行）",
+      "default": "同事们一直在干活，\\n回来看一眼就知道进度",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "通知 JSON：[{name, text, time?, color?}]（2–5 条）",
+      "default": "[{\"name\": \"Codex\", \"text\": \"接口跑通，等你看一眼\", \"time\": \"02:14\", \"color\": \"mint\"}, {\"name\": \"Claude\", \"text\": \"选题写好 3 个\", \"time\": \"07:30\", \"color\": \"pink\"}, {\"name\": \"Grok\", \"text\": \"复查完了，2 处要改\", \"time\": \"08:05\", \"color\": \"sky\"}, {\"name\": \"小黑\", \"text\": \"草稿已推到剪映\", \"time\": \"08:40\", \"color\": \"yellow\"}]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.7,
+  "license": "MIT"
+}

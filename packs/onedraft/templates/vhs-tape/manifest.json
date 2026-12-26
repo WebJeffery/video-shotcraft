@@ -1,0 +1,51 @@
+{
+  "id": "onedraft/vhs-tape",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "录像带画面",
+    "en": "Vhs Tape"
+  },
+  "category": "ideas",
+  "intents": [
+    "pain",
+    "story"
+  ],
+  "tags": [
+    "痛点 / 焦虑场景",
+    "讲故事 / 场景 / 人物"
+  ],
+  "tone": "复古",
+  "slot": "body",
+  "description": "深夜、监控视角、被困住的感觉",
+  "speech": "凌晨两点，他还在改第七版。",
+  "examples": [
+    "examples/night.json"
+  ],
+  "parameters": [
+    {
+      "id": "lines",
+      "label": "字幕 JSON：[\"…\"] 2–4 行",
+      "default": "[\"凌晨 2:13\", \"他还在剪那条视频\", \"这已经是第 7 版了\"]",
+      "type": "array"
+    },
+    {
+      "id": "stamp",
+      "label": "右下角时间码",
+      "default": "DEC 04 2026",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.6,
+  "license": "MIT"
+}

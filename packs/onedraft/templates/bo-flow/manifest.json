@@ -1,0 +1,55 @@
+{
+  "id": "onedraft/bo-flow",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·流水线",
+    "en": "Bo Flow"
+  },
+  "category": "process",
+  "intents": [
+    "process"
+  ],
+  "tags": [
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "清爽",
+  "slot": "body",
+  "description": "一条流程 / 流水线的几步：步骤卡 + 虚线 + 小球跑过每一步（3–5 步）",
+  "speech": "从选题到发布，一共四步。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "一条视频的流水线",
+      "type": "text"
+    },
+    {
+      "id": "steps",
+      "label": "步骤 JSON：[{title, desc?, color?}]（3–5 步）",
+      "default": "[{\"title\": \"选题\", \"desc\": \"对标库挑一条\"}, {\"title\": \"文案\", \"desc\": \"导演稿 + 口播\"}, {\"title\": \"剪辑\", \"desc\": \"自动出剪映草稿\"}, {\"title\": \"发布\", \"desc\": \"标题 / 封面 / 话题\"}]",
+      "type": "text"
+    },
+    {
+      "id": "summary",
+      "label": "底部总结（可空）",
+      "default": "选题 → 文案 → 剪辑 → 发布，一个群接力",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.3,
+  "license": "MIT"
+}

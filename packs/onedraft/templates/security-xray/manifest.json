@@ -1,0 +1,49 @@
+{
+  "id": "onedraft/security-xray",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "安检扫描",
+    "en": "Security Xray"
+  },
+  "category": "story",
+  "intents": [
+    "evidence"
+  ],
+  "tags": [
+    "证据 / 辟谣 / 核对 / 揭秘"
+  ],
+  "tone": "科技",
+  "slot": "body",
+  "description": "一件件过安检，揪出有问题的那个",
+  "speech": "这五条文案里，只有一条有问题，你看出来了吗？",
+  "examples": [
+    "examples/prompt.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "你的提示词，过一遍安检",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "过机的东西 JSON：[{label, flag?: true, reason?}] 2–5 件",
+      "default": "[{\"label\": \"角色设定\"}, {\"label\": \"任务目标\"}, {\"label\": \"\\\"写得好一点\\\"\", \"flag\": true, \"reason\": \"太模糊\"}, {\"label\": \"输出格式\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 12.5,
+  "license": "MIT"
+}

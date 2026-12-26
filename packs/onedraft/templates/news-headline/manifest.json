@@ -1,0 +1,73 @@
+{
+  "id": "onedraft/news-headline",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "新闻标题",
+    "en": "News Headline"
+  },
+  "category": "story",
+  "intents": [
+    "news"
+  ],
+  "tags": [
+    "新闻 / 资讯 / 发布"
+  ],
+  "tone": "新闻",
+  "slot": "body",
+  "description": "一条新闻标题卡",
+  "speech": "昨天，剪映上线了 AI 自动剪辑。",
+  "examples": [
+    "examples/model-release.json"
+  ],
+  "parameters": [
+    {
+      "id": "source",
+      "label": "栏目 / 来源标签",
+      "default": "AI 快讯",
+      "type": "text"
+    },
+    {
+      "id": "date",
+      "label": "日期",
+      "default": "2026.12.03",
+      "type": "text"
+    },
+    {
+      "id": "headline",
+      "label": "新闻标题",
+      "default": "Anthropic 发布新模型，编程能力再创新高",
+      "type": "text"
+    },
+    {
+      "id": "marks",
+      "label": "重点词",
+      "default": "[\"编程能力\"]",
+      "type": "array"
+    },
+    {
+      "id": "points",
+      "label": "要点 JSON，0–3 条",
+      "default": "[\"长任务可连续工作数小时\", \"价格不变\", \"今天起全量开放\"]",
+      "type": "array"
+    },
+    {
+      "id": "credit",
+      "label": "信息来源（可空）",
+      "default": "来源：官方博客",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.85,
+  "license": "MIT"
+}

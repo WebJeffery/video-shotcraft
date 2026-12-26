@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/pixel-quest",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "像素闯关",
+    "en": "Pixel Quest"
+  },
+  "category": "data",
+  "intents": [
+    "growth",
+    "process"
+  ],
+  "tags": [
+    "成长 / 升级 / 进度 / 坚持",
+    "流程 / 步骤 / 工作流"
+  ],
+  "tone": "趣味",
+  "slot": "body",
+  "description": "像素小人一关关跳到终点，阶段性成长",
+  "speech": "新手村、第一千粉、第一个商单、全职，一关关打过来。",
+  "examples": [
+    "examples/newbie.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "新手做博主的五关",
+      "type": "text"
+    },
+    {
+      "id": "stages",
+      "label": "平台 JSON：[\"…\"] 3–6 个",
+      "default": "[\"开号\", \"第一条\", \"第一个赞\", \"第一个爆款\", \"第一笔收入\"]",
+      "type": "array"
+    },
+    {
+      "id": "goal",
+      "label": "终点旗子上的字",
+      "default": "通关！",
+      "type": "text"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 6.5,
+  "license": "MIT"
+}

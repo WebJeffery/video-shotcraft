@@ -1,0 +1,61 @@
+{
+  "id": "onedraft/bo-cycle",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "BO·循环图",
+    "en": "Bo Cycle"
+  },
+  "category": "ideas",
+  "intents": [
+    "concept"
+  ],
+  "tags": [
+    "定义 / 讲一个概念"
+  ],
+  "tone": "清爽",
+  "slot": "body",
+  "description": "一个会循环 / 越转越好的过程：虚线环转动 + 圆心 + 3–4 个节点",
+  "speech": "做完复盘，写进记忆，下次就更快。",
+  "examples": [
+    "examples/default.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题",
+      "default": "越用越顺手",
+      "type": "text"
+    },
+    {
+      "id": "desc",
+      "label": "说明（可空，可用 \\n 换行）",
+      "default": "每次复盘都写进它的记忆，\\n下次少说一遍",
+      "type": "text"
+    },
+    {
+      "id": "center",
+      "label": "圆心文字（≤3 字）",
+      "default": "记忆",
+      "type": "text"
+    },
+    {
+      "id": "items",
+      "label": "环上节点：字符串数组（3–4 个，按顺时针）",
+      "default": "[\"做\", \"复盘\", \"写进记忆\", \"下次更快\"]",
+      "type": "text"
+    },
+    {
+      "id": "hold",
+      "label": "停几秒",
+      "default": "1.5",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 4.3,
+  "license": "MIT"
+}

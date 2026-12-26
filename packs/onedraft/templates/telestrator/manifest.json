@@ -1,0 +1,57 @@
+{
+  "id": "onedraft/telestrator",
+  "engine": "gsap-html",
+  "type": "layout",
+  "entry": "template.html",
+  "name": {
+    "zh": "战术板画线",
+    "en": "Telestrator"
+  },
+  "category": "demo",
+  "intents": [
+    "over",
+    "cause"
+  ],
+  "tags": [
+    "叠在录屏 / 实拍上",
+    "原因分析 / 推导 / 拆问题"
+  ],
+  "tone": "新闻",
+  "slot": "over",
+  "description": "画面定格，在上面画圈画箭头分析（像体育解说）",
+  "speech": "暂停一下，你看这里，就是这一步做错了。",
+  "examples": [
+    "examples/hook.json"
+  ],
+  "parameters": [
+    {
+      "id": "title",
+      "label": "标题（可空）",
+      "default": "这个开头，三秒钟做了三件事",
+      "type": "text"
+    },
+    {
+      "id": "image",
+      "label": "底图（项目里的图片路径或网址，可空；空则画一块示意屏）",
+      "default": "",
+      "type": "text"
+    },
+    {
+      "id": "marks",
+      "label": "标注 JSON：[{type: circle|arrow|box, x, y, x2?, y2?, r?, label}]，坐标 0–1",
+      "default": "[{\"type\": \"circle\", \"x\": 0.3, \"y\": 0.3, \"r\": 0.12, \"label\": \"① 大字钩子\"}, {\"type\": \"arrow\", \"x\": 0.75, \"y\": 0.2, \"x2\": 0.6, \"y2\": 0.55, \"label\": \"② 手指向结果\"}, {\"type\": \"box\", \"x\": 0.15, \"y\": 0.7, \"x2\": 0.85, \"y2\": 0.88, \"label\": \"③ 字幕先给答案\"}]",
+      "type": "array"
+    },
+    {
+      "id": "bg",
+      "label": "背景：paper / green / white",
+      "default": "paper",
+      "type": "text"
+    }
+  ],
+  "hidden": [],
+  "defaultStyle": "botoffice",
+  "aspect": "16x9",
+  "seconds": 5.8,
+  "license": "MIT"
+}
